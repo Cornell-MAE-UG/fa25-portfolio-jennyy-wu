@@ -456,7 +456,7 @@ main .wrapper,
         <div class="image-wrapper">
           <img
             class="project-image"
-            src="{{ '/assets/images/submersible.jpeg' | relative_url }}"
+            src="{{ '/assets/images/submersible.png' | relative_url }}"
             alt="Submersible XRP underwater robot">
         </div>
 

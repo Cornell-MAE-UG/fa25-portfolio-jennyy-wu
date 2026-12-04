@@ -254,7 +254,7 @@ permalink: /projects/
     <a class="project-card"
        href="{{ '/projects/submersible-xrp/' | relative_url }}">
       <div class="project-image-wrap">
-        <img src="{{ '/assets/images/submersible.jpeg' | relative_url }}"
+        <img src="{{ '/assets/images/submersible.png' | relative_url }}"
              alt="Submersible XRP">
       </div>
       <div class="project-heading">

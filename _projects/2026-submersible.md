@@ -368,7 +368,7 @@ main.page-content > .wrapper {
 
     <figure class="sub-hero">
       <img
-        src="{{ '/assets/images/submersible.jpeg' | relative_url }}"
+        src="{{ '/assets/images/submersible.png' | relative_url }}"
         alt="Submersible underwater robotics project"
       >
       <figcaption>
