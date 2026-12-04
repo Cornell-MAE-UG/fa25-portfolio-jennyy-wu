@@ -831,17 +831,13 @@ main.page-content > .wrapper {
     <div class="sub-gallery">
 
       <figure>
-        <div class="sub-placeholder">
-          <div class="sub-placeholder-icon">+</div>
-          <div class="sub-placeholder-title">
-            Equations of Motion
-          </div>
-          <div class="sub-placeholder-note">
-            Add free-body diagram showing
+        <img
+          src="{{ '/assets/images/sub_fbd.png' | relative_url }}"
+          alt="free-body diagram showing
             both thruster forces, geometry,
-            and yaw moment.
-          </div>
-        </div>
+            and yaw moment."
+          loading="lazy"
+        >
         <figcaption>
           Figure 12. Dual-thruster free-body diagram.
         </figcaption>
