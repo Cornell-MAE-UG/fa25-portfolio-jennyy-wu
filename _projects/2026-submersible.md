@@ -346,23 +346,21 @@ main.page-content > .wrapper {
 
     <div class="sub-text">
       <p>
-        The Submersible is a Cornell Cup Robotics
-        project focused on developing an underwater
-        robot capable of collecting water samples for
-        microplastics research in collaboration with
-        EarthEcho. The robot uses a waterproof housing,
-        motor-driven thrusters, and a syringe-based
-        ballast system to control its movement and depth.
+        The Submersible is an underwater robot developed by
+        Cornell Cup Robotics in collaboration with EarthEcho
+        to collect water samples for microplastics research.
+        The robot combines a waterproof enclosure, dual
+        thrusters, and a syringe-based ballast system to
+        control its movement and depth.
       </p>
 
       <p>
-        I worked on the mechanical design and prototyping
-        of the robot, particularly its waterproof housing
-        and syringe-based ballast mechanisms. My work
-        involved designing components in Fusion 360,
-        3D printing prototypes, assembling mechanisms,
-        and troubleshooting issues related to
-        waterproofing and buoyancy.
+        My work focuses on mechanical design, CAD modeling,
+        rapid prototyping, waterproofing, and system
+        integration. Throughout development, I worked on
+        designing and manufacturing mechanical components,
+        troubleshooting assembly issues, and improving
+        the robot's overall functionality.
       </p>
     </div>
 
@@ -372,70 +370,142 @@ main.page-content > .wrapper {
         alt="Submersible underwater robotics project"
       >
       <figcaption>
-        Figure 1. Submersible robotic system.
+        Figure 1. Cornell Cup Robotics Submersible.
       </figcaption>
     </figure>
 
   </section>
 
-  <!-- ===== SYSTEM DESIGN ===== -->
+  <!-- ===== MECHANICAL DESIGN ===== -->
 
   <section id="system-design">
 
-    <h2>System Design &amp; CAD Assembly</h2>
+    <h2>Mechanical Design &amp; System Integration</h2>
 
     <div class="sub-text">
       <p>
         The robot was designed around a cylindrical
         waterproof enclosure containing the electronics,
         motors, and syringe mechanisms. Two external
-        thrusters provide underwater movement, while
-        three syringes serve separate functions: two
-        control buoyancy and one collects water samples.
+        thrusters provide propulsion and steering, while
+        three internal syringes control buoyancy and
+        collect water samples.
       </p>
 
       <p>
-        I used Fusion 360 to design the housing and
-        internal mounting components, considering
-        how the electronics, XRP platform, motors,
-        and moving mechanisms would fit together.
-        A major challenge was keeping the assembly
-        compact without sacrificing access to
-        components or compromising the waterproof seal.
+        Using Fusion 360, I developed mechanical components
+        that considered structural support, component
+        clearance, accessibility, and ease of assembly.
+        The designs were refined through multiple
+        iterations of CAD modeling and 3D printing.
+      </p>
+    </div>
+
+    <h3>External Chassis &amp; Thruster Mounts</h3>
+
+    <div class="sub-text">
+      <p>
+        The external chassis was designed to wrap around
+        the cylindrical housing and securely support
+        two thrusters. The split-ring design allows
+        the assembly to be installed and removed
+        without modifying the main enclosure.
+      </p>
+
+      <p>
+        Triangular supports reinforce the thruster
+        mounting arms while minimizing unnecessary
+        material. The symmetrical placement of the
+        thrusters allows the robot to move forward
+        with equal thrust and turn using differential
+        thrust.
       </p>
     </div>
 
     <div class="sub-gallery">
 
       <figure>
-        <div class="sub-placeholder">
-          <div class="sub-placeholder-icon">+</div>
-          <div class="sub-placeholder-title">
-            Full CAD Assembly
-          </div>
-          <div class="sub-placeholder-note">
-            Add a Fusion 360 isometric view
-            of the complete submersible.
-          </div>
-        </div>
+        <img
+          src="{{ '/assets/images/sub_mount_cad.png' | relative_url }}"
+          alt="External chassis CAD model"
+          loading="lazy"
+        >
         <figcaption>
-          Figure 2. CAD model of the complete robot.
+          Split-ring chassis with reinforced thruster mounts.
         </figcaption>
       </figure>
 
       <figure>
-        <div class="sub-placeholder">
-          <div class="sub-placeholder-icon">+</div>
-          <div class="sub-placeholder-title">
-            Internal Component Layout
-          </div>
-          <div class="sub-placeholder-note">
-            Add a CAD view of the electronics,
-            syringes, motors, and mounting trays.
-          </div>
-        </div>
+        <img
+          src="{{ '/assets/images/sub_thruster_cad.png' | relative_url }}"
+          alt="Complete dual-thruster CAD assembly"
+          loading="lazy"
+        >
         <figcaption>
-          Figure 3. Internal mechanical assembly.
+          Integrated chassis, thrusters, and lower fin.
+        </figcaption>
+      </figure>
+
+    </div>
+
+    <h3>Lower Fin Design</h3>
+
+    <div class="sub-text">
+      <p>
+        The lower fin was designed with rounded edges
+        and a recessed mounting interface. Its removable
+        design allows the external assembly to be
+        modified independently of the main housing.
+        The mounting holes provide a secure connection
+        between the fin and chassis.
+      </p>
+    </div>
+
+    <figure class="sub-full">
+      <img
+        src="{{ '/assets/images/sub_fin_cad.png' | relative_url }}"
+        alt="Lower fin CAD model"
+        loading="lazy"
+        style="max-height: 340px; object-fit: contain;"
+      >
+      <figcaption>
+        Lower fin geometry and mounting features.
+      </figcaption>
+    </figure>
+
+    <h3>Manufacturing &amp; Assembly</h3>
+
+    <div class="sub-text">
+      <p>
+        The mechanical components were manufactured
+        using 3D printing. Physical prototypes allowed
+        us to evaluate component fit, mounting alignment,
+        structural support, and assembly clearance
+        before integrating the complete robot.
+      </p>
+    </div>
+
+    <div class="sub-gallery">
+
+      <figure>
+        <img
+          src="{{ '/assets/images/sub_thruster_prototype.png' | relative_url }}"
+          alt="Manufactured thruster mounting assembly"
+          loading="lazy"
+        >
+        <figcaption>
+          3D-printed chassis with installed thrusters.
+        </figcaption>
+      </figure>
+
+      <figure>
+        <img
+          src="{{ '/assets/images/sub_assembly.png' | relative_url }}"
+          alt="Internal mechanical assembly"
+          loading="lazy"
+        >
+        <figcaption>
+          Assembly and integration of internal components.
         </figcaption>
       </figure>
 
