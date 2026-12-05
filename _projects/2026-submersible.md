@@ -405,25 +405,6 @@ main.page-content > .wrapper {
       </p>
     </div>
 
-    <div class="sub-specs">
-
-      <div class="sub-spec">
-        <div class="sub-spec-number">2</div>
-        <div class="sub-spec-name">Propulsion thrusters</div>
-      </div>
-
-      <div class="sub-spec">
-        <div class="sub-spec-number">2</div>
-        <div class="sub-spec-name">Ballast syringes</div>
-      </div>
-
-      <div class="sub-spec">
-        <div class="sub-spec-number">1</div>
-        <div class="sub-spec-name">Water sampling syringe</div>
-      </div>
-
-    </div>
-
     <div class="sub-gallery">
 
       <figure>
