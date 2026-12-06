@@ -513,7 +513,7 @@ main.page-content > .wrapper {
 
   </section>
 
-  <!-- ===== BALLAST SYSTEM ===== -->
+    <!-- ===== BALLAST SYSTEM ===== -->
 
   <section id="ballast">
 
@@ -521,39 +521,44 @@ main.page-content > .wrapper {
 
     <div class="sub-text">
       <p>
-        The ballast system uses two motor-driven syringes with rack-and-pinion mechanisms to control the robot's buoyancy. Drawing in water increases the robot's mass and helps it sink, while expelling water helps it rise. A third syringe is dedicated to collecting water samples.
+        The ballast system uses two motor-driven syringes
+        with rack-and-pinion mechanisms to control the
+        robot's buoyancy. Drawing in water increases the
+        robot's mass and helps it sink, while expelling
+        water helps it rise. A third syringe is dedicated
+        to collecting water samples.
       </p>
 
       <p>
-        During development, we considered motor torque, gear alignment, syringe friction, ballast capacity, and space constraints within the cylindrical enclosure.
+        During development, we considered motor torque,
+        gear alignment, syringe friction, ballast capacity,
+        and space constraints within the cylindrical enclosure.
       </p>
-
     </div>
 
-    <div class="sub-gallery sub-ballast-gallery">
-
-      <figure>
-        <img
-          src="{{ '/assets/images/sub_ballast.jpeg' | relative_url }}"
-          alt="Physical ballast mechanism"
-          loading="lazy"
-        >
-        <figcaption>
-          Physical prototype of the ballast system.
-        </figcaption>
-      </figure>
-
-    </div>
+    <figure class="sub-full">
+      <img
+        src="{{ '/assets/images/sub_ballast.jpeg' | relative_url }}"
+        alt="Physical ballast mechanism"
+        loading="lazy"
+        style="max-height: 340px; object-fit: contain;"
+      >
+      <figcaption>
+        Physical prototype of the rack-and-pinion ballast system.
+      </figcaption>
+    </figure>
 
     <h3>Ballast Mechanism Demonstration</h3>
 
-    <figure class="sub-full">
-
     <div class="sub-text">
       <p>
-        The video demonstrates the motor-driven actuation of the syringe plunger.
+        The video demonstrates how the motor-driven
+        rack-and-pinion mechanism converts rotational
+        motion into linear movement of the syringe plunger.
       </p>
     </div>
+
+    <figure class="sub-full">
 
       <video
         controls
@@ -563,7 +568,7 @@ main.page-content > .wrapper {
         style="width: 100%; max-height: 480px; border-radius: 4px;"
       >
         <source
-          src="{{ '/assets/images/ballast_mechanism.mp4' | relative_url }}"
+          src="{{ '/assets/videos/ballast_mechanism.mp4' | relative_url }}"
           type="video/mp4"
         >
         Your browser does not support embedded videos.
