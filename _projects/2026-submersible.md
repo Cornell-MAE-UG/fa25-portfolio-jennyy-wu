@@ -524,28 +524,26 @@ main.page-content > .wrapper {
         To control the robot's buoyancy, we developed
         a ballast system using two syringes driven
         by N20 motors and rack-and-pinion mechanisms.
-        The motor rotates a pinion gear, which drives
+        Each motor rotates a pinion gear, which drives
         a linear rack connected to the syringe plunger.
-        This converts rotational motion into the
-        linear motion needed to draw in or expel water.
+        This converts rotational motion into linear
+        motion to draw in or expel water.
       </p>
 
       <p>
-        Retracting the plunger draws water into the
-        syringe, increasing the robot's mass and
-        helping it sink. Extending the plunger expels
-        water, decreasing its mass and allowing the
-        robot to rise. This provides a way to adjust
-        buoyancy without relying entirely on the thrusters.
+        Retracting the plungers draws water into the
+        syringes, increasing the robot's mass and
+        helping it sink. Extending the plungers expels
+        water, decreasing its mass and helping it rise.
+        A third syringe is dedicated to collecting
+        water samples.
       </p>
 
       <p>
-        The design required considering motor torque,
-        rack-and-pinion alignment, syringe friction,
-        available water volume, and the placement
-        of both ballast mechanisms inside the housing.
-        We tested the mechanism separately to verify
-        that the motors could move the plungers.
+        The design required consideration of motor
+        torque, gear alignment, syringe friction,
+        available ballast capacity, and the packaging
+        of the mechanisms inside the enclosure.
       </p>
     </div>
 
@@ -554,27 +552,60 @@ main.page-content > .wrapper {
       <figure>
         <img
           src="{{ '/assets/images/motor_mount.jpeg' | relative_url }}"
-          alt="Motor mounting and syringe actuation prototype"
+          alt="Motor mounting and syringe actuation components"
           loading="lazy"
         >
         <figcaption>
-          Figure 4. 3D-printed motor mounting and
-          syringe actuation components.
+          Motor mounting and syringe actuation components.
         </figcaption>
       </figure>
 
       <figure>
         <img
           src="{{ '/assets/images/sub_ballast.jpeg' | relative_url }}"
-          alt="Physical rack-and-pinion ballast prototype"
+          alt="Physical ballast mechanism"
           loading="lazy"
         >
         <figcaption>
-          Figure 5. Physical prototype of the
-          rack-and-pinion ballast system.
+          Physical prototype of the ballast system.
         </figcaption>
       </figure>
 
+    </div>
+
+    <h3>Ballast Mechanism Demonstration</h3>
+
+    <figure class="sub-full">
+
+      <video
+        controls
+        muted
+        playsinline
+        preload="metadata"
+        style="width: 100%; max-height: 480px; border-radius: 4px;"
+      >
+        <source
+          src="{{ '/assets/images/sub_ballast_demo.mp4' | relative_url }}"
+          type="video/mp4"
+        >
+        Your browser does not support embedded videos.
+      </video>
+
+      <figcaption>
+        Bench testing of the motor-driven syringe
+        actuation mechanism.
+      </figcaption>
+
+    </figure>
+
+    <div class="sub-text">
+      <p>
+        Initial testing successfully demonstrated
+        motor-driven syringe actuation. Further
+        underwater testing is needed to determine
+        whether the available ballast capacity is
+        sufficient for reliable depth control.
+      </p>
     </div>
 
   </section>
@@ -681,188 +712,172 @@ main.page-content > .wrapper {
 
     <div class="sub-text">
       <p>
-        Waterproofing was another major challenge
-        because even a small leak could damage
-        the electronics inside the robot.
-        Our original design used a cylindrical
-        tube with end caps containing openings
-        for external connections.
+        Waterproofing was one of the largest challenges
+        during development. The cylindrical enclosure
+        needed to protect the electronics while allowing
+        electrical wiring and tubing to pass through
+        the end caps.
       </p>
 
       <p>
-        During manufacturing, we drilled the
-        port holes before fully tightening the
-        end caps. When the caps were installed
-        in their final positions, the holes
-        no longer aligned correctly.
+        During initial manufacturing, the port holes
+        were drilled before the end caps were fully
+        tightened. Once the caps were installed in
+        their final positions, the openings no longer
+        aligned correctly.
       </p>
 
       <p>
-        We attempted to correct the problem
-        by redrilling the openings and applying
-        sealing material, but these repairs
-        did not produce a reliable watertight seal.
-      </p>
-    </div>
-
-    <h3>Housing Redesign</h3>
-
-    <div class="sub-text">
-      <p>
-        Rather than continuing to repair the
-        original end caps, we began redesigning
-        the housing to incorporate the port
-        openings directly into the 3D-printed
-        components. This approach aims to
-        improve alignment, reduce potential
-        leak paths, and make assembly
-        more consistent.
-      </p>
-
-      <p>
-        The redesign also considers sealing
-        around external connections, access
-        to internal components, and reducing
-        the overall housing volume to address
-        the buoyancy problem.
+        We attempted to resolve the issue by redrilling
+        the openings and applying sealing material.
+        However, these repairs did not provide a
+        reliable watertight seal.
       </p>
     </div>
 
     <div class="sub-gallery">
 
       <figure>
-        <div class="sub-placeholder">
-          <div class="sub-placeholder-icon">+</div>
-          <div class="sub-placeholder-title">
-            Original End Cap
-          </div>
-          <div class="sub-placeholder-note">
-            Add photo or CAD view showing
-            the drilled ports and alignment issue.
-          </div>
-        </div>
+        <img
+          src="{{ '/assets/images/sub_cap_detail.webp' | relative_url }}"
+          alt="End cap with tubing and electrical connections"
+          loading="lazy"
+        >
         <figcaption>
-          Figure 8. Original end-cap design.
+          End-cap assembly with external connections.
         </figcaption>
       </figure>
 
       <figure>
-        <div class="sub-placeholder">
-          <div class="sub-placeholder-icon">+</div>
-          <div class="sub-placeholder-title">
-            Redesigned End Cap
-          </div>
-          <div class="sub-placeholder-note">
-            Add CAD view of the updated
-            port geometry and sealing features.
-          </div>
-        </div>
+        <img
+          src="{{ '/assets/images/sub_cap_front.webp' | relative_url }}"
+          alt="Front view of submersible end cap"
+          loading="lazy"
+        >
         <figcaption>
-          Figure 9. Redesigned end cap
-          with integrated ports.
+          Port placement and end-cap mounting interface.
         </figcaption>
       </figure>
 
     </div>
 
-  </section>
-
-  <!-- ===== PROTOTYPING ===== -->
-
-  <section id="prototyping">
-
-    <h2>3D Printing &amp; Prototyping</h2>
+    <h3>Design Iteration</h3>
 
     <div class="sub-text">
       <p>
-        I used Fusion 360 and 3D printing to
-        develop and revise the housing, mounting
-        trays, and mechanical components.
-        Prototyping allowed us to identify
-        problems with fit, port placement,
-        component clearance, and assembly
-        before integrating the full robot.
+        Rather than continuing to repair the original
+        enclosure, we began redesigning the housing
+        to incorporate the port openings directly
+        into the manufactured components.
       </p>
 
       <p>
-        Design considerations included the
-        fit between the tube and end caps,
-        motor and syringe mounting positions,
-        clearance for moving racks, and
-        space for electronics and wiring.
-        These iterations helped us improve
-        the mechanical layout as the
-        design evolved.
+        This approach aims to improve alignment,
+        reduce potential leak paths, and make assembly
+        more consistent while maintaining access
+        to the internal electronics and mechanisms.
       </p>
     </div>
 
-    <div class="sub-gallery">
+  </section>
 
-      <figure>
-        <div class="sub-placeholder">
-          <div class="sub-placeholder-icon">+</div>
-          <div class="sub-placeholder-title">
-            3D-Printed Components
-          </div>
-          <div class="sub-placeholder-note">
-            Add photograph of printed housing,
-            mounting, or syringe components.
-          </div>
-        </div>
-        <figcaption>
-          Figure 10. Manufactured prototype components.
-        </figcaption>
-      </figure>
 
-      <figure>
-        <div class="sub-placeholder">
-          <div class="sub-placeholder-icon">+</div>
-          <div class="sub-placeholder-title">
-            Internal Assembly
-          </div>
-          <div class="sub-placeholder-note">
-            Add photograph showing components
-            installed inside the housing.
-          </div>
-        </div>
-        <figcaption>
-          Figure 11. Submersible mechanical assembly.
-        </figcaption>
-      </figure>
+  <!-- ===== BUOYANCY ===== -->
+
+  <section id="buoyancy">
+
+    <h2>Buoyancy &amp; Housing Optimization</h2>
+
+    <div class="sub-text">
+      <p>
+        Initial water testing revealed that the
+        original housing was too buoyant for the
+        available ballast capacity. The large
+        enclosure displaced enough water that
+        the robot remained positively buoyant.
+      </p>
+
+      <p>
+        According to Archimedes' principle, the
+        buoyant force acting on the robot depends
+        on the volume of displaced water:
+      </p>
+    </div>
+
+    <div class="sub-equation">
+
+      <div class="sub-equation-main">
+        F<sub>b</sub> =
+        ρ<sub>water</sub>gV<sub>displaced</sub>
+      </div>
+
+      <div class="sub-equation-note">
+        Buoyant force = water density × gravitational
+        acceleration × displaced volume
+      </div>
 
     </div>
 
+    <div class="sub-text">
+      <p>
+        To address this issue, we began reducing
+        the overall housing volume while preserving
+        sufficient space for the electronics,
+        motors, and syringe mechanisms.
+      </p>
+
+      <p>
+        The redesign requires balancing internal
+        component packaging with the amount of
+        water the ballast system can take in.
+        The goal is to bring the robot closer to
+        neutral buoyancy so that smaller changes
+        in ballast mass can control its depth.
+      </p>
+    </div>
+
+    <figure class="sub-hero">
+      <img
+        src="{{ '/assets/images/sub_pool.webp' | relative_url }}"
+        alt="Submersible prototype during pool testing"
+        loading="lazy"
+        style="max-height: 500px; object-fit: contain;"
+      >
+      <figcaption>
+        Initial pool testing to evaluate buoyancy
+        and mechanical integration.
+      </figcaption>
+    </figure>
+
   </section>
+
 
   <!-- ===== SYSTEM DYNAMICS ===== -->
 
   <section id="system-dynamics">
 
-    <h2>System Dynamics &amp; Control Modeling</h2>
+    <h2>System Dynamics &amp; Feedback Control</h2>
 
     <p class="sub-project-note">
-      MAE 3260 System Dynamics — Super Sub Bros.
+      MAE 3260: System Dynamics — Super Sub Bros.
     </p>
 
     <div class="sub-text">
       <p>
         Alongside the mechanical development of
-        the Submersible, I began studying
-        the robot's motion as part of MAE 3260:
-        System Dynamics. Our project, "Super Sub Bros.,"
-        investigates how two side-by-side thrusters
-        produce forward motion and allow the robot
-        to change its heading underwater.
+        the Submersible, I investigated the robot's
+        underwater motion as part of MAE 3260:
+        System Dynamics.
       </p>
 
       <p>
-        My role focuses on developing mathematical
-        models using Newton's laws and differential
-        equations, then deriving transfer functions
-        relating thruster inputs to the robot's motion.
-        We plan to use MATLAB to simulate the
-        robot's open-loop response and study how
-        different thrust inputs affect its movement.
+        Our group developed mathematical models
+        using Newton's laws, differential equations,
+        and transfer functions to describe the
+        relationship between thruster inputs,
+        forward motion, and rotational motion.
+        We then used MATLAB to compare open-loop
+        and closed-loop control strategies.
       </p>
     </div>
 
@@ -874,106 +889,169 @@ main.page-content > .wrapper {
         their forces combine to move the robot
         forward. When the thrust differs between
         the two sides, the resulting moment causes
-        the robot to turn. Our model will describe
-        both forward and rotational motion.
+        the robot to rotate about its vertical axis.
       </p>
     </div>
 
-    <div class="sub-gallery">
+    <figure class="sub-full">
+      <img
+        src="{{ '/assets/images/sub_fbd.png' | relative_url }}"
+        alt="Dual-thruster free-body diagram"
+        loading="lazy"
+        style="max-height: 420px; object-fit: contain;"
+      >
+      <figcaption>
+        Free-body diagram describing forward motion
+        and yaw rotation.
+      </figcaption>
+    </figure>
 
-      <figure>
-        <img
-          src="{{ '/assets/images/sub_fbd.png' | relative_url }}"
-          alt="free-body diagram showing
-            both thruster forces, geometry,
-            and yaw moment."
-          loading="lazy"
-        >
-        <figcaption>
-          Figure 12. Dual-thruster free-body diagram.
-        </figcaption>
-      </figure>
+    <div class="sub-equation">
 
-      <figure>
-        <div class="sub-placeholder">
-          <div class="sub-placeholder-icon">+</div>
-          <div class="sub-placeholder-title">
-            MATLAB Open-Loop Response
-          </div>
-          <div class="sub-placeholder-note">
-            Add MATLAB heading response
-            plot for a selected thrust input.
-          </div>
-        </div>
-        <figcaption>
-          Figure 13. Open-loop heading simulation.
-        </figcaption>
-      </figure>
+      <div class="sub-equation-main">
+        F<sub>net</sub> = F<sub>L</sub> + F<sub>R</sub>
+      </div>
+
+      <div class="sub-equation-main">
+        |τ<sub>yaw</sub>| =
+        (d / 2)|F<sub>R</sub> − F<sub>L</sub>|
+      </div>
+
+      <div class="sub-equation-note">
+        Forward thrust depends on the sum of the
+        thruster forces, while the magnitude of
+        the turning moment depends on their difference
+        and center-to-center spacing, d.
+      </div>
 
     </div>
 
-    <h3>Feedback Control &amp; 90° Turn</h3>
+    <h3>90° Turn Simulation</h3>
 
     <div class="sub-text">
       <p>
-        The next stage is to investigate feedback
-        control for a commanded 90° turn.
-        Using the mathematical model, we plan
-        to design a controller and compare
-        open-loop and closed-loop responses.
-        We will evaluate turning accuracy,
-        response time, and the robot's ability
-        to reach the desired heading.
+        Using the mathematical model, we simulated
+        a commanded 90-degree turn and compared
+        three control strategies: timed open-loop
+        control, proportional (P) control, and
+        proportional-derivative (PD) control.
       </p>
 
       <p>
-        This analysis connects our mechanical
-        design decisions with the robot's
-        dynamic behavior, providing a better
-        understanding of how thruster inputs
-        affect underwater movement.
+        The controllers were evaluated based on
+        rise time, overshoot, settling time,
+        and required differential thrust.
       </p>
     </div>
 
-    <div class="sub-gallery">
+    <figure class="sub-full">
+      <img
+        src="{{ '/assets/images/sub_heading_comparison.webp' | relative_url }}"
+        alt="MATLAB comparison of open-loop P and PD heading responses"
+        loading="lazy"
+      >
+      <figcaption>
+        Simulated heading responses for a commanded
+        90-degree turn.
+      </figcaption>
+    </figure>
 
-      <figure>
-        <div class="sub-placeholder">
-          <div class="sub-placeholder-icon">+</div>
-          <div class="sub-placeholder-title">
-            Feedback-Control Diagram
-          </div>
-          <div class="sub-placeholder-note">
-            Add controller, robot dynamics,
-            heading output, and feedback loop.
-          </div>
-        </div>
-        <figcaption>
-          Figure 14. Closed-loop control block diagram.
-        </figcaption>
-      </figure>
+    <div class="sub-specs">
 
-      <figure>
-        <div class="sub-placeholder">
-          <div class="sub-placeholder-icon">+</div>
-          <div class="sub-placeholder-title">
-            Open-Loop vs. Closed-Loop
-          </div>
-          <div class="sub-placeholder-note">
-            Add MATLAB comparison of heading
-            responses for a commanded 90° turn.
-          </div>
+      <div class="sub-spec">
+        <div class="sub-spec-number">92.7%</div>
+        <div class="sub-spec-name">
+          Overshoot reduction<br>
+          from P to PD control
         </div>
-        <figcaption>
-          Figure 15. Planned heading-response comparison.
-        </figcaption>
-      </figure>
+      </div>
+
+      <div class="sub-spec">
+        <div class="sub-spec-number">4.60%</div>
+        <div class="sub-spec-name">
+          PD controller<br>
+          overshoot
+        </div>
+      </div>
+
+      <div class="sub-spec">
+        <div class="sub-spec-number">7.46 s</div>
+        <div class="sub-spec-name">
+          PD controller<br>
+          settling time
+        </div>
+      </div>
 
     </div>
 
+    <div class="sub-text">
+      <p>
+        The open-loop response gradually approached
+        the desired heading without overshoot but
+        had a relatively slow rise time of 9.76 seconds.
+        P control reduced the rise time to 1.43 seconds
+        but introduced 63.08% overshoot and significant
+        oscillations.
+      </p>
+
+      <p>
+        Adding derivative feedback increased the
+        effective damping of the system, reducing
+        overshoot to 4.60% and settling time to
+        7.46 seconds. PD control provided the best
+        balance between turning speed, accuracy,
+        and damping in the simulated system.
+      </p>
+    </div>
+
+    <h3>Control Effort</h3>
+
+    <figure class="sub-full">
+      <img
+        src="{{ '/assets/images/sub_control_effort.png' | relative_url }}"
+        alt="Differential thrust comparison for open-loop P and PD control"
+        loading="lazy"
+      >
+      <figcaption>
+        Required differential thrust for each
+        control strategy.
+      </figcaption>
+    </figure>
+
+    <div class="sub-text">
+      <p>
+        Both feedback controllers required an
+        initial differential thrust of 0.7854 N,
+        compared with 0.09469 N for open-loop
+        control.
+      </p>
+
+      <p>
+        P control repeatedly reversed the differential
+        thrust to correct heading overshoot.
+        PD control produced fewer oscillatory
+        corrections because the derivative term
+        opposed rotational motion.
+      </p>
+
+      <p>
+        This analysis connects the robot's mechanical
+        design with its dynamic behavior and provides
+        a foundation for future implementation
+        of heading control.
+      </p>
+    </div>
+
+    <p class="sub-project-note">
+      Results are based on MATLAB simulations.
+      Actual thruster capabilities and controller
+      performance must be verified through physical testing.
+    </p>
+
   </section>
 
-  <!-- ===== TESTING ===== -->
+
+  <!-- ===== TESTING & RESULTS ===== -->
 
   <section id="testing">
 
@@ -981,111 +1059,136 @@ main.page-content > .wrapper {
 
     <div class="sub-text">
       <p>
-        We tested the thrusters and ballast
-        system individually to verify that
-        the mechanisms operated as intended.
-        Both systems were able to move
-        during initial testing.
+        Initial testing demonstrated the operation
+        of the individual thrusters and syringe
+        actuation mechanisms. Mechanical assembly
+        and pool testing also helped identify
+        challenges involving waterproofing,
+        buoyancy, and component integration.
       </p>
 
       <p>
-        However, the housing introduced
-        separate challenges involving
-        waterproofing and buoyancy.
-        These tests helped us identify
-        the areas requiring redesign
-        before integrating the electronics
-        into a fully operational underwater robot.
+        These results guided subsequent design
+        iterations and provided a clearer understanding
+        of the requirements for a fully operational
+        underwater sampling robot.
       </p>
     </div>
 
-    <h3>Waterproofing Tests</h3>
+    <div style="
+      max-width: 800px;
+      margin: 28px auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 18px;
+      text-align: left;
+    ">
+
+      <div style="
+        background: #f7f7f6;
+        padding: 24px;
+        border-radius: 4px;
+      ">
+        <h3 style="margin-top: 0;">Completed</h3>
+
+        <p style="font-size: 14px;">
+          ✓ Mechanical CAD development<br>
+          ✓ 3D-printed prototypes<br>
+          ✓ Thruster actuation testing<br>
+          ✓ Syringe actuation testing<br>
+          ✓ Initial pool testing<br>
+          ✓ MATLAB control simulations
+        </p>
+      </div>
+
+      <div style="
+        background: #f7f7f6;
+        padding: 24px;
+        border-radius: 4px;
+      ">
+        <h3 style="margin-top: 0;">Next Steps</h3>
+
+        <p style="font-size: 14px;">
+          • Validate waterproof enclosure<br>
+          • Optimize ballast capacity<br>
+          • Measure actual thruster output<br>
+          • Implement heading feedback control<br>
+          • Verify underwater depth control<br>
+          • Demonstrate water sampling
+        </p>
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- ===== REFLECTION ===== -->
+
+  <section id="reflection">
+
+    <h2>Engineering Takeaways</h2>
 
     <div class="sub-text">
       <p>
-        Our leak-testing approach involves
-        assembling the empty housing without
-        electronics, submerging it in water,
-        and introducing low-pressure air.
-        Escaping bubbles can help identify
-        gaps around ports, end caps, or
-        other sealing surfaces.
+        This project taught me the importance of
+        designing mechanical components with
+        manufacturing, assembly, and real-world
+        operating conditions in mind.
       </p>
 
       <p>
-        This allows us to investigate
-        potential leak paths without
-        exposing the electronics to water.
+        Challenges involving waterproofing and
+        buoyancy showed how individual design
+        decisions can affect the performance
+        of an entire system. Combining hands-on
+        prototyping with mathematical modeling
+        also helped me better understand the
+        relationship between mechanical design
+        and feedback control.
       </p>
     </div>
+
+  </section>
+
+
+  <!-- ===== TEAM ===== -->
+
+  <section id="team">
+
+    <h2>The Team</h2>
 
     <div class="sub-gallery">
 
       <figure>
-        <div class="sub-placeholder">
-          <div class="sub-placeholder-icon">+</div>
-          <div class="sub-placeholder-title">
-            Waterproofing Test
-          </div>
-          <div class="sub-placeholder-note">
-            Add photo of the empty housing
-            during submerged leak testing.
-          </div>
-        </div>
+        <img
+          src="{{ '/assets/images/sub_team_work.webp' | relative_url }}"
+          alt="Cornell Cup Robotics team assembling the submersible"
+          loading="lazy"
+          style="height: 340px; object-fit: cover;"
+        >
         <figcaption>
-          Figure 16. Housing leak-testing setup.
+          Mechanical assembly and system integration.
         </figcaption>
       </figure>
 
       <figure>
-        <div class="sub-placeholder">
-          <div class="sub-placeholder-icon">+</div>
-          <div class="sub-placeholder-title">
-            Ballast Mechanism Test
-          </div>
-          <div class="sub-placeholder-note">
-            Add photo of the syringe and
-            rack-and-pinion test setup.
-          </div>
-        </div>
+        <img
+          src="{{ '/assets/images/sub_team.webp' | relative_url }}"
+          alt="Cornell Cup Robotics Submersible team"
+          loading="lazy"
+          style="height: 340px; object-fit: cover;"
+        >
         <figcaption>
-          Figure 17. Testing the syringe actuation system.
+          Cornell Cup Robotics Submersible Team.
         </figcaption>
       </figure>
 
     </div>
 
-    <h3>Current Design Status</h3>
-
-    <div class="sub-text">
-      <p>
-        Initial thruster and syringe actuation
-        tests demonstrated that the individual
-        mechanisms could move as intended.
-        The housing redesign is focused on
-        improving waterproofing and reducing
-        displaced volume. Further testing
-        is needed to verify the revised
-        enclosure and demonstrate reliable
-        buoyancy control underwater.
-      </p>
-    </div>
-
-    <figure class="sub-full">
-      <div class="sub-placeholder wide">
-        <div class="sub-placeholder-icon">▶</div>
-        <div class="sub-placeholder-title">
-          Submersible Testing Video
-        </div>
-        <div class="sub-placeholder-note">
-          Add footage of the thrusters,
-          syringe actuation, or underwater testing.
-        </div>
-      </div>
-      <figcaption>
-        Video 1. Submersible mechanical testing.
-      </figcaption>
-    </figure>
+    <p class="sub-project-note">
+      Cornell Cup Robotics · Fall 2026
+    </p>
 
   </section>
 
