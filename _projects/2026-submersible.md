@@ -499,7 +499,7 @@ figcaption {
 
     </div>
 
-    <h2>Keel Design</h2>
+    <h3>Keel Design</h3>
 
 <p>
   The keel was designed with rounded edges, mounting holes, and a 
