@@ -499,30 +499,37 @@ figcaption {
 
     </div>
 
-    <h3>Keel Design</h3>
+    <h2>Keel Design</h2>
 
-    <div class="sub-text">
-      <p>
-        The keel was designed with rounded edges
-        and a recessed mounting interface. Its removable
-        design allows the external assembly to be
-        modified independently of the main housing.
-        The mounting holes provide a secure connection
-        between the fin and chassis.
-      </p>
-    </div>
+<p>
+  The keel was designed with rounded edges, mounting holes, and a 
+  recessed mounting interface for easy assembly and removal. 
+  A recessed pocket was incorporated to accommodate additional 
+  weight, helping counteract excess buoyancy and improve underwater 
+  stability by lowering the robot's center of gravity.
+</p>
 
-    <figure class="sub-full">
-      <img
-        src="{{ '/assets/images/sub_fin_cad.png' | relative_url }}"
-        alt="Keel CAD model"
-        loading="lazy"
-        style="max-height: 340px; object-fit: contain;"
-      >
-      <figcaption>
-        Keel geometry and mounting features.
-      </figcaption>
-    </figure>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 24px; margin: 30px auto;">
+
+  <figure style="flex: 1 1 300px; max-width: 450px; margin: 0;">
+    <img src="{{ site.baseurl }}/assets/images/keel.png"
+         alt="Keel exterior design"
+         style="width: 100%; height: 280px; object-fit: contain; border-radius: 10px;">
+    <figcaption style="text-align: center; color: #777; font-size: 14px;">
+      Keel geometry and mounting features.
+    </figcaption>
+  </figure>
+
+  <figure style="flex: 1 1 300px; max-width: 450px; margin: 0;">
+    <img src="{{ site.baseurl }}/assets/images/keel-weight.png"
+         alt="Recessed pocket for additional weight"
+         style="width: 100%; height: 280px; object-fit: contain; border-radius: 10px;">
+    <figcaption style="text-align: center; color: #777; font-size: 14px;">
+      Recessed pocket for additional weight.
+    </figcaption>
+  </figure>
+
+</div>
 
     <h3>Manufacturing &amp; Assembly</h3>
 
