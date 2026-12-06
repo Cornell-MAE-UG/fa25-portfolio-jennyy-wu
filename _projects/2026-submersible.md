@@ -733,201 +733,190 @@ main.page-content > .wrapper {
 
   <!-- ===== SYSTEM DYNAMICS ===== -->
 
-  <section id="system-dynamics">
+<section id="system-dynamics">
 
-    <h2>System Dynamics &amp; Feedback Control</h2>
+  <h2>System Dynamics &amp; Feedback Control</h2>
 
-    <p class="sub-project-note">
-      MAE 3260: System Dynamics — Super Sub Bros.
+  <p class="sub-project-note">
+    MAE 3260 System Dynamics — Super Sub Bros.
+  </p>
+
+  <div class="sub-text">
+    <p>
+      Alongside the mechanical development of the Submersible,
+      I studied the robot's motion as part of MAE 3260:
+      System Dynamics. Our project explored how differential
+      thrust controls underwater movement and how feedback
+      control can improve turning performance.
     </p>
 
-    <div class="sub-text">
-      <p>
-        Alongside the mechanical development of
-        the Submersible, I investigated the robot's
-        underwater motion as part of MAE 3260:
-        System Dynamics.
-      </p>
+    <p>
+      Using Newton's laws, differential equations, transfer
+      functions, and MATLAB simulations, we modeled the robot's
+      forward and rotational motion and compared open-loop,
+      proportional (P), and proportional-derivative (PD) control.
+    </p>
+  </div>
 
-      <p>
-        Our group developed mathematical models
-        using Newton's laws, differential equations,
-        and transfer functions to describe the
-        relationship between thruster inputs,
-        forward motion, and rotational motion.
-        We then used MATLAB to compare open-loop
-        and closed-loop control strategies.
-      </p>
-    </div>
+  <h3>Dual-Thruster Motion Model</h3>
 
-    <h3>Dual-Thruster Motion Model</h3>
+  <div class="sub-text">
+    <p>
+      Equal thrust from both motors produces forward motion
+      (surge), while unequal thrust creates a moment that
+      rotates the robot (yaw). Hydrodynamic resistance
+      opposes both types of motion.
+    </p>
+  </div>
 
-    <div class="sub-text">
-      <p>
-        When both thrusters generate equal thrust,
-        their forces combine to move the robot
-        forward. When the thrust differs between
-        the two sides, the resulting moment causes
-        the robot to rotate about its vertical axis.
-      </p>
-    </div>
+  <figure class="sub-full">
+    <img
+      src="{{ '/assets/images/sub_fbd.png' | relative_url }}"
+      alt="Dual-thruster free-body diagram"
+      loading="lazy"
+      style="max-width: 650px; margin: 0 auto;"
+    >
+    <figcaption>
+      Free-body diagram showing thruster forces,
+      robot geometry, and rotational motion.
+    </figcaption>
+  </figure>
 
-    <figure class="sub-full">
-      <img
-        src="{{ '/assets/images/sub_fbd.png' | relative_url }}"
-        alt="Dual-thruster free-body diagram"
-        loading="lazy"
-        style="max-height: 420px; object-fit: contain;"
-      >
-      <figcaption>
-        Free-body diagram describing forward motion
-        and yaw rotation.
-      </figcaption>
-    </figure>
+  <h3>Mathematical Modeling</h3>
 
-    <div class="sub-equation">
-
-      <div class="sub-equation-main">
-        F<sub>net</sub> = F<sub>L</sub> + F<sub>R</sub>
-      </div>
-
-      <div class="sub-equation-main">
-        |τ<sub>yaw</sub>| =
-        (d / 2)|F<sub>R</sub> − F<sub>L</sub>|
-      </div>
-
-      <div class="sub-equation-note">
-        Forward thrust depends on the sum of the
-        thruster forces, while the magnitude of
-        the turning moment depends on their difference
-        and center-to-center spacing, d.
-      </div>
-
-    </div>
-
-    <h3>90° Turn Simulation</h3>
-
-    <div class="sub-text">
-      <p>
-        Using the mathematical model, we simulated
-        a commanded 90-degree turn and compared
-        three control strategies: timed open-loop
-        control, proportional (P) control, and
-        proportional-derivative (PD) control.
-      </p>
-
-      <p>
-        The controllers were evaluated based on
-        rise time, overshoot, settling time,
-        and required differential thrust.
-      </p>
-    </div>
-
-    <figure class="sub-full">
-      <img
-        src="{{ '/assets/images/sub_heading_comparison.webp' | relative_url }}"
-        alt="MATLAB comparison of open-loop P and PD heading responses"
-        loading="lazy"
-      >
-      <figcaption>
-        Simulated heading responses for a commanded
-        90-degree turn.
-      </figcaption>
-    </figure>
-
-    <div class="sub-specs">
-
-      <div class="sub-spec">
-        <div class="sub-spec-number">92.7%</div>
-        <div class="sub-spec-name">
-          Overshoot reduction<br>
-          from P to PD control
-        </div>
-      </div>
-
-      <div class="sub-spec">
-        <div class="sub-spec-number">4.60%</div>
-        <div class="sub-spec-name">
-          PD controller<br>
-          overshoot
-        </div>
-      </div>
-
-      <div class="sub-spec">
-        <div class="sub-spec-number">7.46 s</div>
-        <div class="sub-spec-name">
-          PD controller<br>
-          settling time
-        </div>
-      </div>
-
-    </div>
-
-    <div class="sub-text">
-      <p>
-        The open-loop response gradually approached
-        the desired heading without overshoot but
-        had a relatively slow rise time of 9.76 seconds.
-        P control reduced the rise time to 1.43 seconds
-        but introduced 63.08% overshoot and significant
-        oscillations.
-      </p>
-
-      <p>
-        Adding derivative feedback increased the
-        effective damping of the system, reducing
-        overshoot to 4.60% and settling time to
-        7.46 seconds. PD control provided the best
-        balance between turning speed, accuracy,
-        and damping in the simulated system.
-      </p>
-    </div>
-
-    <h3>Control Effort</h3>
-
-    <figure class="sub-full">
-      <img
-        src="{{ '/assets/images/sub_control_effort.png' | relative_url }}"
-        alt="Differential thrust comparison for open-loop P and PD control"
-        loading="lazy"
-      >
-      <figcaption>
-        Required differential thrust for each
-        control strategy.
-      </figcaption>
-    </figure>
-
-    <div class="sub-text">
-      <p>
-        Both feedback controllers required an
-        initial differential thrust of 0.7854 N,
-        compared with 0.09469 N for open-loop
-        control.
-      </p>
-
-      <p>
-        P control repeatedly reversed the differential
-        thrust to correct heading overshoot.
-        PD control produced fewer oscillatory
-        corrections because the derivative term
-        opposed rotational motion.
-      </p>
-
-      <p>
-        This analysis connects the robot's mechanical
-        design with its dynamic behavior and provides
-        a foundation for future implementation
-        of heading control.
-      </p>
-    </div>
-
-    <p class="sub-project-note">
-      Results are based on MATLAB simulations.
-      Actual thruster capabilities and controller
-      performance must be verified through physical testing.
+  <div class="sub-text">
+    <p>
+      The robot was modeled as a rigid body with an estimated
+      mass of 8 kg, a housing length of 36 cm, a diameter
+      of 16 cm, and a thruster spacing of 25.54 cm.
+      Linear hydrodynamic damping was assumed to simplify
+      the analysis.
     </p>
 
-  </section>
+    <p>
+      <strong>Surge:</strong>
+      m(dv/dt) + b<sub>v</sub>v = F<sub>L</sub> + F<sub>R</sub>
+    </p>
+
+    <p>
+      <strong>Yaw:</strong>
+      I<sub>z</sub>(dω/dt) + b<sub>ω</sub>ω =
+      (d/2)(F<sub>R</sub> − F<sub>L</sub>)
+    </p>
+
+    <p>
+      These equations describe how thrust, inertia, and
+      hydrodynamic damping affect the robot's velocity
+      and heading.
+    </p>
+  </div>
+
+  <h3>Open-Loop Dynamic Response</h3>
+
+  <div class="sub-gallery">
+
+    <figure>
+      <img
+        src="{{ '/assets/images/open_loop_surge.png' | relative_url }}"
+        alt="Open-loop surge response"
+        loading="lazy"
+      >
+      <figcaption>
+        Forward velocity and displacement under constant thrust.
+      </figcaption>
+    </figure>
+
+    <figure>
+      <img
+        src="{{ '/assets/images/open_loop_yaw.png' | relative_url }}"
+        alt="Open-loop yaw response"
+        loading="lazy"
+      >
+      <figcaption>
+        Yaw rate and heading under constant differential thrust.
+      </figcaption>
+    </figure>
+
+  </div>
+
+  <div class="sub-text">
+    <p>
+      Forward velocity approaches 0.25 m/s, while yaw rate
+      approaches 0.50 rad/s. Although both rates stabilize,
+      displacement and heading continue to increase under
+      sustained thrust. This demonstrates the need for
+      controlling thrust to achieve a desired heading.
+    </p>
+  </div>
+
+  <h3>90° Turn Simulation</h3>
+
+  <div class="sub-text">
+    <p>
+      Three control methods were simulated in MATLAB to
+      compare their ability to achieve a 90° turn.
+      Open-loop control used a timed thrust input, while
+      P and PD control used heading feedback.
+    </p>
+  </div>
+
+  <figure class="sub-full">
+    <img
+      src="{{ '/assets/images/90_degree_turn.png' | relative_url }}"
+      alt="90-degree turn controller comparison"
+      loading="lazy"
+      style="max-width: 650px; margin: 0 auto;"
+    >
+    <figcaption>
+      Comparison of simulated open-loop, P, and PD heading responses.
+    </figcaption>
+  </figure>
+
+  <div class="sub-text">
+    <p>
+      Open-loop control approached 90° slowly, while P control
+      responded faster but produced significant overshoot and
+      oscillations. PD control increased effective damping,
+      improving the overall turning response.
+    </p>
+  </div>
+
+  <div class="sub-meta">
+
+    <div>
+      <div class="sub-meta-heading">Overshoot Reduction</div>
+      <div class="sub-meta-value">
+        <strong>92.7%</strong>
+      </div>
+    </div>
+
+    <div>
+      <div class="sub-meta-heading">PD Overshoot</div>
+      <div class="sub-meta-value">
+        <strong>4.60%</strong>
+      </div>
+    </div>
+
+    <div>
+      <div class="sub-meta-heading">PD Settling Time</div>
+      <div class="sub-meta-value">
+        <strong>7.46 s</strong>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="sub-text">
+    <p>
+      PD control reduced overshoot from 63.08% to 4.60%
+      and settling time from 32.5 s to 7.46 s.
+      These results provide a foundation for implementing
+      heading control on the physical robot after
+      experimental validation.
+    </p>
+  </div>
+
+</section>
 
 
   <!-- ===== TESTING & RESULTS ===== -->
