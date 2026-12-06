@@ -521,44 +521,16 @@ main.page-content > .wrapper {
 
     <div class="sub-text">
       <p>
-        To control the robot's buoyancy, we developed
-        a ballast system using two syringes driven
-        by N20 motors and rack-and-pinion mechanisms.
-        Each motor rotates a pinion gear, which drives
-        a linear rack connected to the syringe plunger.
-        This converts rotational motion into linear
-        motion to draw in or expel water.
+        The ballast system uses two motor-driven syringes with rack-and-pinion mechanisms to control the robot's buoyancy. Drawing in water increases the robot's mass and helps it sink, while expelling water helps it rise. A third syringe is dedicated to collecting water samples.
       </p>
 
       <p>
-        Retracting the plungers draws water into the
-        syringes, increasing the robot's mass and
-        helping it sink. Extending the plungers expels
-        water, decreasing its mass and helping it rise.
-        A third syringe is dedicated to collecting
-        water samples.
+        During development, we considered motor torque, gear alignment, syringe friction, ballast capacity, and space constraints within the cylindrical enclosure.
       </p>
 
-      <p>
-        The design required consideration of motor
-        torque, gear alignment, syringe friction,
-        available ballast capacity, and the packaging
-        of the mechanisms inside the enclosure.
-      </p>
     </div>
 
     <div class="sub-gallery sub-ballast-gallery">
-
-      <figure>
-        <img
-          src="{{ '/assets/images/motor_mount.jpeg' | relative_url }}"
-          alt="Motor mounting and syringe actuation components"
-          loading="lazy"
-        >
-        <figcaption>
-          Motor mounting and syringe actuation components.
-        </figcaption>
-      </figure>
 
       <figure>
         <img
@@ -739,7 +711,7 @@ main.page-content > .wrapper {
 
       <figure>
         <img
-          src="{{ '/assets/images/sub_cap_detail.webp' | relative_url }}"
+          src="{{ '/assets/images/sub_cap_detail.png' | relative_url }}"
           alt="End cap with tubing and electrical connections"
           loading="lazy"
         >
@@ -750,7 +722,7 @@ main.page-content > .wrapper {
 
       <figure>
         <img
-          src="{{ '/assets/images/sub_cap_front.webp' | relative_url }}"
+          src="{{ '/assets/images/sub_cap_front.png' | relative_url }}"
           alt="Front view of submersible end cap"
           loading="lazy"
         >
