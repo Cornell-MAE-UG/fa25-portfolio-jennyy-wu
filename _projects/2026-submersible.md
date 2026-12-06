@@ -305,6 +305,57 @@ main.page-content > .wrapper {
     width: calc(100% - 36px) !important;
   }
 }
+.sub-text {
+  max-width: 950px;
+  margin: 0 auto 20px;
+  line-height: 1.65;
+}
+
+.sub-text p {
+  margin: 12px 0;
+}
+
+.sub-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  max-width: 950px;
+  margin: 24px auto;
+  align-items: center;
+}
+
+.sub-gallery figure {
+  margin: 0;
+}
+
+.sub-gallery img {
+  width: 100%;
+  height: 280px;
+  object-fit: contain;
+  border-radius: 10px;
+}
+
+.sub-full img {
+  display: block;
+  width: 100%;
+  max-width: 650px;
+  margin: 0 auto;
+  border-radius: 10px;
+}
+
+figcaption {
+  font-size: 0.85rem;
+  color: #777;
+  margin-top: 10px;
+  text-align: center;
+}
+
+@media (max-width: 650px) {
+  .sub-gallery {
+    grid-template-columns: 1fr;
+  }
+}
+
 </style>
 
 <div class="sub-page">
@@ -760,56 +811,39 @@ main.page-content > .wrapper {
 
   <h3>Dual-Thruster Motion Model</h3>
 
-  <div class="sub-text">
-    <p>
-      Equal thrust from both motors produces forward motion
-      (surge), while unequal thrust creates a moment that
-      rotates the robot (yaw). Hydrodynamic resistance
-      opposes both types of motion.
-    </p>
-  </div>
+<div class="sub-gallery">
 
-  <figure class="sub-full">
+  <figure>
     <img
       src="{{ '/assets/images/sub_fbd.png' | relative_url }}"
-      alt="Dual-thruster free-body diagram"
-      loading="lazy"
-      style="max-width: 650px; margin: 0 auto;"
+      alt="Submersible motion schematic"
+      style="max-width: 280px; height: auto;"
     >
-    <figcaption>
-      Free-body diagram showing thruster forces,
-      robot geometry, and rotational motion.
-    </figcaption>
+    <figcaption>Top-view motion schematic.</figcaption>
   </figure>
 
-  <h3>Mathematical Modeling</h3>
+  <div style="text-align: left;">
+    <p><strong>Surge Motion</strong></p>
 
-  <div class="sub-text">
     <p>
-      The robot was modeled as a rigid body with an estimated
-      mass of 8 kg, a housing length of 36 cm, a diameter
-      of 16 cm, and a thruster spacing of 25.54 cm.
-      Linear hydrodynamic damping was assumed to simplify
-      the analysis.
+      m(dv/dt) + b<sub>v</sub>v =
+      F<sub>L</sub> + F<sub>R</sub>
     </p>
 
-    <p>
-      <strong>Surge:</strong>
-      m(dv/dt) + b<sub>v</sub>v = F<sub>L</sub> + F<sub>R</sub>
-    </p>
+    <p><strong>Yaw Motion</strong></p>
 
     <p>
-      <strong>Yaw:</strong>
       I<sub>z</sub>(dω/dt) + b<sub>ω</sub>ω =
-      (d/2)(F<sub>R</sub> − F<sub>L</sub>)
+      r(F<sub>R</sub> − F<sub>L</sub>)
     </p>
 
     <p>
-      These equations describe how thrust, inertia, and
-      hydrodynamic damping affect the robot's velocity
-      and heading.
+      Equal thrust produces forward motion, while
+      differential thrust rotates the robot.
     </p>
   </div>
+
+</div>
 
   <h3>Open-Loop Dynamic Response</h3>
 
