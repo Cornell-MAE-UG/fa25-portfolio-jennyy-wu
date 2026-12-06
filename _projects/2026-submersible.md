@@ -727,7 +727,7 @@ figcaption {
 <div style="max-width: 750px; margin: 25px auto;">
   <video controls playsinline preload="metadata"
     style="width: 100%; border-radius: 12px;">
-    <source src="{{ '/assets/images/sub_testing.mp4' | relative_url }}"
+    <source src="{{ '/assets/videos/sub_testing.mp4' | relative_url }}"
       type="video/mp4">
   </video>
 
