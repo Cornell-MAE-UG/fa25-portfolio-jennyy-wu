@@ -1,7 +1,7 @@
 ---
 layout: project
 title: Submersible
-permalink: /projects/submersible-xrp/
+permalink: /projects/submersible/
 description: Cornell Cup Robotics — Underwater Robotics and Mechanical Design
 technologies: [Fusion 360, CAD, 3D Printing, Rack-and-Pinion, Buoyancy, Waterproofing, Robotics, MATLAB, System Dynamics, Feedback Control]
 ---

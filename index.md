@@ -448,16 +448,16 @@ main .wrapper,
 
       </a>
 
-      <!-- 2. SUBMERSIBLE XRP -->
+      <!-- 2. SUBMERSIBLE-->
 
       <a class="project-card"
-         href="{{ '/projects/submersible-xrp/' | relative_url }}">
+         href="{{ '/projects/submersible/' | relative_url }}">
 
         <div class="image-wrapper">
           <img
             class="project-image"
             src="{{ '/assets/images/submersible.png' | relative_url }}"
-            alt="Submersible XRP underwater robot">
+            alt="Submersible underwater robot">
         </div>
 
         <div class="project-info">
