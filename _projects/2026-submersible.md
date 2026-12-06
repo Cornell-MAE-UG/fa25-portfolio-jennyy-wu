@@ -442,17 +442,17 @@ main.page-content > .wrapper {
           loading="lazy"
         >
         <figcaption>
-          Integrated chassis, thrusters, and lower fin.
+          Integrated chassis, thrusters, and keel.
         </figcaption>
       </figure>
 
     </div>
 
-    <h3>Lower Fin Design</h3>
+    <h3>Keel Design</h3>
 
     <div class="sub-text">
       <p>
-        The lower fin was designed with rounded edges
+        The keel was designed with rounded edges
         and a recessed mounting interface. Its removable
         design allows the external assembly to be
         modified independently of the main housing.
@@ -464,12 +464,12 @@ main.page-content > .wrapper {
     <figure class="sub-full">
       <img
         src="{{ '/assets/images/sub_fin_cad.png' | relative_url }}"
-        alt="Lower fin CAD model"
+        alt="Keel CAD model"
         loading="lazy"
         style="max-height: 340px; object-fit: contain;"
       >
       <figcaption>
-        Lower fin geometry and mounting features.
+        Keel geometry and mounting features.
       </figcaption>
     </figure>
 
