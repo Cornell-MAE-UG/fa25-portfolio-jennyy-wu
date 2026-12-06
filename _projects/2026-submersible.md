@@ -779,38 +779,58 @@ figcaption {
     </p>
   </div>
 
-  <h3>Dual-Thruster Motion Model</h3>
+  <h2 style="text-align: center;">Dual-Thruster Motion Model</h2>
 
-<div class="sub-gallery">
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 40px; max-width: 950px; margin: 30px auto;">
 
-  <figure>
-    <img
-      src="{{ '/assets/images/sub_fbd.png' | relative_url }}"
-      alt="Submersible motion schematic"
-      style="max-width: 280px; height: auto;"
-    >
-    <figcaption>Top-view motion schematic.</figcaption>
-  </figure>
+  <!-- Motion Schematic -->
+  <div style="flex: 0 1 280px; text-align: center;">
+    <img src="sub-fbd.png"
+         alt="Top-view motion schematic"
+         style="width: 100%; max-width: 280px; border-radius: 10px;">
 
-  <div style="text-align: left;">
-    <p><strong>Surge Motion</strong></p>
-
-    <p>
-      m(dv/dt) + b<sub>v</sub>v =
-      F<sub>L</sub> + F<sub>R</sub>
+    <p style="font-size: 14px; color: #888; margin-top: 10px;">
+      Top-view motion schematic.
     </p>
+  </div>
 
-    <p><strong>Yaw Motion</strong></p>
+  <!-- Motion Equations -->
+  <div style="flex: 1 1 320px; max-width: 480px;">
 
-    <p>
-      I<sub>z</sub>(dω/dt) + b<sub>ω</sub>ω =
-      r(F<sub>R</sub> − F<sub>L</sub>)
-    </p>
+    <!-- Surge Motion -->
+    <div style="background: white; padding: 25px; border-radius: 12px; margin-bottom: 20px;">
 
-    <p>
-      Equal thrust produces forward motion, while
-      differential thrust rotates the robot.
-    </p>
+      <h3 style="margin-top: 0; font-size: 20px;">
+        Surge — Forward Motion
+      </h3>
+
+      <p style="font-size: 21px; text-align: center; margin: 20px 0;">
+        m(dv/dt) + b<sub>v</sub>v = F<sub>L</sub> + F<sub>R</sub>
+      </p>
+
+      <p style="font-size: 15px; color: #777; margin-bottom: 0;">
+        Combined thrust drives forward motion.
+      </p>
+
+    </div>
+
+    <!-- Yaw Motion -->
+    <div style="background: white; padding: 25px; border-radius: 12px;">
+
+      <h3 style="margin-top: 0; font-size: 20px;">
+        Yaw — Rotational Motion
+      </h3>
+
+      <p style="font-size: 21px; text-align: center; margin: 20px 0;">
+        I<sub>z</sub>(dω/dt) + b<sub>ω</sub>ω = r(F<sub>R</sub> − F<sub>L</sub>)
+      </p>
+
+      <p style="font-size: 15px; color: #777; margin-bottom: 0;">
+        Differential thrust controls the robot's heading.
+      </p>
+
+    </div>
+
   </div>
 
 </div>
