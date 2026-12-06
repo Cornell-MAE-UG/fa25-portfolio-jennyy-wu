@@ -651,7 +651,7 @@ technologies: [Fusion 360, ANSYS, MATLAB, Granta, Material Selection, Fracture M
     </figure>
 
     <figure>
-      <img src="{{ '/assets/images/wrench-drawing.png' | relative_url }}"
+      <img src="{{ '/assets/images/wrench-cad-drawing.png' | relative_url }}"
            alt="Dimensioned engineering drawing">
       <figcaption>
         Figure 5. Dimensioned engineering drawing.
