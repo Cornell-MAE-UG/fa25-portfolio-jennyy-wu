@@ -785,9 +785,10 @@ figcaption {
 
   <!-- Motion Schematic -->
   <div style="flex: 0 1 280px; text-align: center;">
-    <img src="sub_fbd.png"
-         alt="Top-view motion schematic"
-         style="width: 100%; max-width: 280px; border-radius: 10px;">
+    <img src="{{ '/assets/images/sub_fbd.png' | relative_url }}"
+     alt="Top-view motion schematic"
+     loading="lazy"
+     style="width: 100%; max-width: 280px; margin: 0 auto; border-radius: 10px;">
 
     <p style="font-size: 14px; color: #888; margin-top: 10px;">
       Top-view motion schematic.
