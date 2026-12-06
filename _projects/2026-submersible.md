@@ -1162,7 +1162,7 @@ main.page-content > .wrapper {
 
       <figure>
         <img
-          src="{{ '/assets/images/sub_team_work.webp' | relative_url }}"
+          src="{{ '/assets/images/sub_team_work.png' | relative_url }}"
           alt="Cornell Cup Robotics team assembling the submersible"
           loading="lazy"
           style="height: 340px; object-fit: cover;"
@@ -1174,7 +1174,7 @@ main.page-content > .wrapper {
 
       <figure>
         <img
-          src="{{ '/assets/images/sub_team.webp' | relative_url }}"
+          src="{{ '/assets/images/sub_team.png' | relative_url }}"
           alt="Cornell Cup Robotics Submersible team"
           loading="lazy"
           style="height: 340px; object-fit: cover;"
