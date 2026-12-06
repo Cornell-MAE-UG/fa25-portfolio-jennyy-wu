@@ -712,72 +712,42 @@ figcaption {
   </section>
 
 
-  <!-- ===== BUOYANCY ===== -->
+  <!-- ===== TESTING ===== -->
 
-  <section id="buoyancy">
+  <section id="testing">
 
-    <h2>Buoyancy &amp; Housing Optimization</h2>
+    <h2>Prototype Testing</h2>
 
-    <div class="sub-text">
-      <p>
-        Initial water testing revealed that the
-        original housing was too buoyant for the
-        available ballast capacity. The large
-        enclosure displaced enough water that
-        the robot remained positively buoyant.
-      </p>
+    <p>
+      After assembling the submersible, we conducted pool testing
+      to evaluate propulsion, buoyancy, waterproofing, and overall
+      mechanical integration.
+    </p>
 
-      <p>
-        According to Archimedes' principle, the
-        buoyant force acting on the robot depends
-        on the volume of displaced water:
-      </p>
-    </div>
+<div style="max-width: 750px; margin: 25px auto;">
+  <video controls playsinline preload="metadata"
+    style="width: 100%; border-radius: 12px;">
+    <source src="{{ '/assets/images/sub_testing.mp4' | relative_url }}"
+      type="video/mp4">
+  </video>
 
-    <div class="sub-equation">
+  <p style="font-size: 0.85rem; color: #777; margin-top: 8px;">
+    Initial pool testing of the assembled submersible prototype.
+  </p>
+</div>
 
-      <div class="sub-equation-main">
-        F<sub>b</sub> =
-        ρ<sub>water</sub>gV<sub>displaced</sub>
-      </div>
+<p>
+  Testing revealed that the original housing displaced too
+  much water for the available ballast capacity. This led us
+  to reduce the housing volume and reconsider the internal
+  component layout to bring the robot closer to neutral buoyancy.
+</p>
 
-      <div class="sub-equation-note">
-        Buoyant force = water density × gravitational
-        acceleration × displaced volume
-      </div>
-
-    </div>
-
-    <div class="sub-text">
-      <p>
-        To address this issue, we began reducing
-        the overall housing volume while preserving
-        sufficient space for the electronics,
-        motors, and syringe mechanisms.
-      </p>
-
-      <p>
-        The redesign requires balancing internal
-        component packaging with the amount of
-        water the ballast system can take in.
-        The goal is to bring the robot closer to
-        neutral buoyancy so that smaller changes
-        in ballast mass can control its depth.
-      </p>
-    </div>
-
-    <figure class="sub-hero">
-      <img
-        src="{{ '/assets/images/sub_pool.webp' | relative_url }}"
-        alt="Submersible prototype during pool testing"
-        loading="lazy"
-        style="max-height: 500px; object-fit: contain;"
-      >
-      <figcaption>
-        Initial pool testing to evaluate buoyancy
-        and mechanical integration.
-      </figcaption>
-    </figure>
+<p>
+  Future testing will focus on improving depth control,
+  validating the waterproof enclosure, and demonstrating
+  underwater sample collection.
+</p>
 
   </section>
 
