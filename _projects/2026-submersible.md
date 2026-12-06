@@ -786,7 +786,7 @@ figcaption {
     </p>
   </div>
 
-  <h2 style="text-align: center;">Dual-Thruster Motion Model</h2>
+  <h3 style="text-align: center;">Dual-Thruster Motion Model</h3>
 
 <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 40px; max-width: 950px; margin: 30px auto;">
 
