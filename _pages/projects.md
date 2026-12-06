@@ -72,6 +72,16 @@ permalink: /projects/
   min-width: 0;
 }
 
+/* ===== CENTER LAST PROJECT IF ALONE ===== */
+
+@media (min-width: 701px) {
+  .projects-grid > .project-card:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    width: calc((100% - 26px) / 2);
+    justify-self: center;
+  }
+}
+
 /* ===== PROJECT IMAGES ===== */
 
 .project-image-wrap {
@@ -314,7 +324,23 @@ permalink: /projects/
       </p>
     </a>
 
-    <!-- 6. HEAT EXCHANGER -->
+    <!-- 6. TORQUE WRENCH -->
+    <a class="project-card"
+      href="{{ '/projects/torque-wrench/' | relative_url }}">
+      <div class="project-image-wrap">
+        <img src="{{ '/assets/images/wrench-cad.png' | relative_url }}"
+            alt="Torque Wrench Design">
+      </div>
+      <div class="project-heading">
+        <h2>Torque Wrench Design</h2>
+        <span class="project-year">2026</span>
+      </div>
+      <p class="project-description">
+        Material Selection · Mechanical Design · FEA
+      </p>
+    </a>
+
+    <!-- 7. HEAT EXCHANGER -->
     <a class="project-card"
        href="{{ '/projects/heat-exchanger/' | relative_url }}">
       <div class="project-image-wrap">
@@ -330,7 +356,7 @@ permalink: /projects/
       </p>
     </a>
 
-    <!-- 7. SALEM -->
+    <!-- 8. SALEM -->
     <a class="project-card"
        href="{{ '/projects/salem/' | relative_url }}">
       <div class="project-image-wrap">
@@ -346,7 +372,7 @@ permalink: /projects/
       </p>
     </a>
 
-    <!-- 8. CARGO TRANSPORT SYSTEM-->
+    <!-- 9. CARGO TRANSPORT SYSTEM-->
     <a class="project-card"
        href="{{ '/projects/cargo-transport/' | relative_url }}">
       <div class="project-image-wrap">
