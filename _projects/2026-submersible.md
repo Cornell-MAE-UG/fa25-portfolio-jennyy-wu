@@ -512,7 +512,7 @@ figcaption {
 <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 24px; margin: 30px auto;">
 
   <figure style="flex: 1 1 300px; max-width: 450px; margin: 0;">
-    <img src="{{ site.baseurl }}/assets/images/keel.png"
+    <img src="{{ site.baseurl }}/assets/images/sub_keel.png"
          alt="Keel exterior design"
          style="width: 100%; height: 280px; object-fit: contain; border-radius: 10px;">
     <figcaption style="text-align: center; color: #777; font-size: 14px;">
