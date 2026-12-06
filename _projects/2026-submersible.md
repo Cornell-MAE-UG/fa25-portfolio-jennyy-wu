@@ -785,7 +785,7 @@ figcaption {
 
   <!-- Motion Schematic -->
   <div style="flex: 0 1 280px; text-align: center;">
-    <img src="sub-fbd.png"
+    <img src="sub_fbd.png"
          alt="Top-view motion schematic"
          style="width: 100%; max-width: 280px; border-radius: 10px;">
 
