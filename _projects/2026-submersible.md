@@ -549,6 +549,12 @@ main.page-content > .wrapper {
 
     <figure class="sub-full">
 
+    <div class="sub-text">
+      <p>
+        The video demonstrates the motor-driven actuation of the syringe plunger.
+      </p>
+    </div>
+
       <video
         controls
         muted
@@ -557,7 +563,7 @@ main.page-content > .wrapper {
         style="width: 100%; max-height: 480px; border-radius: 4px;"
       >
         <source
-          src="{{ '/assets/images/sub_ballast_demo.mp4' | relative_url }}"
+          src="{{ '/assets/images/ballast_mechanism.mp4' | relative_url }}"
           type="video/mp4"
         >
         Your browser does not support embedded videos.
@@ -569,16 +575,6 @@ main.page-content > .wrapper {
       </figcaption>
 
     </figure>
-
-    <div class="sub-text">
-      <p>
-        Initial testing successfully demonstrated
-        motor-driven syringe actuation. Further
-        underwater testing is needed to determine
-        whether the available ballast capacity is
-        sufficient for reliable depth control.
-      </p>
-    </div>
 
   </section>
 
