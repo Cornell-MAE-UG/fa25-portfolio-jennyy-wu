@@ -919,105 +919,69 @@ main.page-content > .wrapper {
 </section>
 
 
-  <!-- ===== TESTING & RESULTS ===== -->
+  <!-- ===== RESULTS ===== -->
 
-  <section id="testing">
+<section id="testing">
 
-    <h2>Testing &amp; Results</h2>
+  <h2>Results &amp; Future Development</h2>
 
-    <div class="sub-text">
-      <p>
-        Initial testing demonstrated the operation
-        of the individual thrusters and syringe
-        actuation mechanisms. Mechanical assembly
-        and pool testing also helped identify
-        challenges involving waterproofing,
-        buoyancy, and component integration.
-      </p>
+  <div class="sub-text">
+    <p>
+      The table below compares the simulated performance
+      of three control methods for a 90° turn.
+    </p>
+  </div>
 
-      <p>
-        These results guided subsequent design
-        iterations and provided a clearer understanding
-        of the requirements for a fully operational
-        underwater sampling robot.
-      </p>
-    </div>
+  <table style="margin: 30px auto; text-align: center;
+                border-collapse: collapse; width: 85%;">
+    <thead>
+      <tr style="border-bottom: 1px solid #888;">
+        <th>Performance</th>
+        <th>Open-Loop</th>
+        <th>P</th>
+        <th>PD</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Rise time (s)</td>
+        <td>9.76</td>
+        <td>1.43</td>
+        <td>2.65</td>
+      </tr>
+      <tr>
+        <td>Settling time (s)</td>
+        <td>18.40</td>
+        <td>32.50</td>
+        <td><strong>7.46</strong></td>
+      </tr>
+      <tr>
+        <td>Overshoot (%)</td>
+        <td>0.00</td>
+        <td>63.08</td>
+        <td>4.60</td>
+      </tr>
+      <tr>
+        <td>Peak thrust (N)</td>
+        <td>0.095</td>
+        <td>0.785</td>
+        <td>0.785</td>
+      </tr>
+    </tbody>
+  </table>
 
-    <div style="
-      max-width: 800px;
-      margin: 28px auto;
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-      gap: 18px;
-      text-align: left;
-    ">
+  <div class="sub-text">
+    <p>
+      PD control provided the best overall turning performance,
+      reducing overshoot by 92.7% compared to P control.
+      Physical testing revealed challenges with waterproofing
+      and buoyancy. Future development will focus on improving
+      these systems and validating the simulated controller
+      on the physical robot.
+    </p>
+  </div>
 
-      <div style="
-        background: #f7f7f6;
-        padding: 24px;
-        border-radius: 4px;
-      ">
-        <h3 style="margin-top: 0;">Completed</h3>
-
-        <p style="font-size: 14px;">
-          ✓ Mechanical CAD development<br>
-          ✓ 3D-printed prototypes<br>
-          ✓ Thruster actuation testing<br>
-          ✓ Syringe actuation testing<br>
-          ✓ Initial pool testing<br>
-          ✓ MATLAB control simulations
-        </p>
-      </div>
-
-      <div style="
-        background: #f7f7f6;
-        padding: 24px;
-        border-radius: 4px;
-      ">
-        <h3 style="margin-top: 0;">Next Steps</h3>
-
-        <p style="font-size: 14px;">
-          • Validate waterproof enclosure<br>
-          • Optimize ballast capacity<br>
-          • Measure actual thruster output<br>
-          • Implement heading feedback control<br>
-          • Verify underwater depth control<br>
-          • Demonstrate water sampling
-        </p>
-      </div>
-
-    </div>
-
-  </section>
-
-
-  <!-- ===== REFLECTION ===== -->
-
-  <section id="reflection">
-
-    <h2>Engineering Takeaways</h2>
-
-    <div class="sub-text">
-      <p>
-        This project taught me the importance of
-        designing mechanical components with
-        manufacturing, assembly, and real-world
-        operating conditions in mind.
-      </p>
-
-      <p>
-        Challenges involving waterproofing and
-        buoyancy showed how individual design
-        decisions can affect the performance
-        of an entire system. Combining hands-on
-        prototyping with mathematical modeling
-        also helped me better understand the
-        relationship between mechanical design
-        and feedback control.
-      </p>
-    </div>
-
-  </section>
+</section>
 
 
   <!-- ===== TEAM ===== -->
