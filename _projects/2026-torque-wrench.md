@@ -104,6 +104,19 @@ technologies: [Fusion 360, ANSYS, MATLAB, Granta, Material Selection, Fracture M
   max-width: 680px;
 }
 
+.wrench-cover {
+  width: 100%;
+  max-width: 850px;
+  margin: 26px auto;
+}
+
+.wrench-cover img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
 .wrench-page figcaption {
   margin-top: 9px;
   font-size: 12px;
@@ -299,6 +312,12 @@ technologies: [Fusion 360, ANSYS, MATLAB, Granta, Material Selection, Fracture M
       <span class="wrench-meta-label">Year</span>
       <span class="wrench-meta-value">Fall 2026</span>
     </div>
+    <div>
+    <span class="wrench-meta-label">Group Members</span>
+    <span class="wrench-meta-value">
+      Jenny Wu, Azra Ozgen, Anya Besana
+    </span>
+  </div>
   </div>
 
   <h2>Project Overview</h2>
@@ -320,7 +339,7 @@ technologies: [Fusion 360, ANSYS, MATLAB, Granta, Material Selection, Fracture M
 
   <figure class="wrench-hero">
     <img src="{{ '/assets/images/wrench-cad.png' | relative_url }}"
-         alt="Redesigned torque wrench CAD model">
+        alt="Redesigned torque wrench CAD model">
     <figcaption>
       Figure 1. CAD model of the redesigned torque wrench.
     </figcaption>

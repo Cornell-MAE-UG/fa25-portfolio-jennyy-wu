@@ -328,7 +328,7 @@ permalink: /projects/
     <a class="project-card"
       href="{{ '/projects/torque-wrench/' | relative_url }}">
       <div class="project-image-wrap">
-        <img src="{{ '/assets/images/wrench-cad.png' | relative_url }}"
+        <img src="{{ '/assets/images/torque-wrench.png' | relative_url }}"
             alt="Torque Wrench Design">
       </div>
       <div class="project-heading">
