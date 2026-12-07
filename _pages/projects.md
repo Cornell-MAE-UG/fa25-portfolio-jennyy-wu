@@ -364,7 +364,7 @@ permalink: /projects/
              alt="Fire suppression machine">
       </div>
       <div class="project-heading">
-        <h2>SALEM (Semi-Autonomous Lightweight Extinguishing Machine)</h2>
+        <h2>Semi-Auton Extinguishing Machine)</h2>
         <span class="project-year">2024</span>
       </div>
       <p class="project-description">
