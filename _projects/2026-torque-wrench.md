@@ -2004,7 +2004,7 @@ technologies: [Fusion 360, ANSYS, MATLAB, Granta, Material Selection, Fracture M
     and FEM are both important during the design process.
   </p>
 
-  <h3>Local Strength & Fatigue Estimates</h3>
+  <h3>Local Strength, Fracture & Fatigue Estimates</h3>
 
   <p>
     To investigate the significance of the localized
@@ -2054,6 +2054,37 @@ technologies: [Fusion 360, ANSYS, MATLAB, Granta, Material Selection, Fracture M
     </div>
 
   </div>
+    <div class="wrench-equation">
+
+    <span class="wrench-equation-label">
+      Preliminary Local Fracture Safety Factor
+    </span>
+
+    K<sub>I</sub> = 1.12(82.072)√[π(0.04)]
+
+    <br>
+
+    K<sub>I</sub> ≈ 32.59 ksi·√in
+
+    <br>
+
+    n<sub>crack</sub> = 123 / 32.59
+
+    <span class="wrench-equation-result">
+      n<sub>crack</sub> ≈ 3.77
+    </span>
+
+  </div>
+
+  <p>
+    Applying the assumed crack geometry factor and crack
+    depth to the maximum FEM normal stress produces a
+    preliminary fracture safety factor of approximately
+    3.77. This exceeds the required minimum of 2.00.
+    However, a dedicated fracture mechanics analysis
+    would be necessary to verify the actual crack behavior
+    at the drive-to-handle connection.
+  </p>
 
   <p>
     These estimates indicate that the localized stress
@@ -2098,7 +2129,7 @@ technologies: [Fusion 360, ANSYS, MATLAB, Granta, Material Selection, Fracture M
           <td>Crack growth safety factor</td>
           <td>≥ 2.00</td>
           <td class="wrench-pass">7.89</td>
-          <td>Not verified</td>
+          <td class="wrench-pass">3.77 — Preliminary estimate</td>
         </tr>
 
         <tr>
@@ -2325,7 +2356,7 @@ technologies: [Fusion 360, ANSYS, MATLAB, Granta, Material Selection, Fracture M
 
   <h2>Engineering Reflection</h2>
 
-  <h3>Manufacturing & Commercial Considerations</h3>
+  <h3>1. Manufacturing & Commercial Considerations</h3>
 
   <p>
     If we were going to manufacture and sell this
@@ -2353,7 +2384,7 @@ technologies: [Fusion 360, ANSYS, MATLAB, Granta, Material Selection, Fracture M
     after repeated use or accidental drops.
   </p>
 
-  <h3>Additional Knowledge & Skills</h3>
+  <h3>2. Additional Knowledge & Skills</h3>
 
   <p>
     We would need to learn more about taking a design
@@ -2381,7 +2412,7 @@ technologies: [Fusion 360, ANSYS, MATLAB, Granta, Material Selection, Fracture M
     results of our simulations.
   </p>
 
-  <h3>Acquiring Engineering Knowledge</h3>
+  <h3>3. Acquiring Engineering Knowledge</h3>
 
   <p>
     We would reach out to engineers and machinists
@@ -2408,7 +2439,7 @@ technologies: [Fusion 360, ANSYS, MATLAB, Granta, Material Selection, Fracture M
     in the real world.
   </p>
 
-  <h3>Lifelong Learning in Engineering</h3>
+  <h3>4. Lifelong Learning in Engineering</h3>
 
   <p>
     One of our favorite parts of engineering is that
