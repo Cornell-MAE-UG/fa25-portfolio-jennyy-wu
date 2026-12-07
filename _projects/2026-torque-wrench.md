@@ -569,6 +569,14 @@ technologies: [Fusion 360, ANSYS, MATLAB, Granta, Material Selection, Fracture M
     objectives for our redesign.
   </p>
 
+  <figure class="wrench-hero" style="max-width: 380px;">
+    <img src="{{ '/assets/images/wrench-drive-sketch.png' | relative_url }}"
+        alt="Original torque wrench drive geometry sketch">
+    <figcaption>
+      Figure 2. Original drive geometry and dimensions.
+    </figcaption>
+  </figure>
+
   <h3>Baseline Geometry & Material Properties</h3>
 
   <div class="wrench-table-wrap">
@@ -661,6 +669,16 @@ technologies: [Fusion 360, ANSYS, MATLAB, Granta, Material Selection, Fracture M
     estimated using material data at 100,000 cycles
     under fully reversed loading (R = −1).
   </p>
+
+  <figure class="wrench-hero" style="max-width: 620px;">
+    <img src="{{ '/assets/images/wrench-loading-diagram.png' | relative_url }}"
+        alt="Simplified torque wrench geometry and loading diagram">
+    <figcaption>
+      Figure 3. Simplified torque wrench model showing
+      the applied force, torque, coordinate system
+      and geometric dimensions.
+    </figcaption>
+  </figure>
 
   <h3>Baseline Hand Calculations</h3>
 
@@ -956,7 +974,7 @@ technologies: [Fusion 360, ANSYS, MATLAB, Granta, Material Selection, Fracture M
       <img src="{{ '/assets/images/wrench-baseline-stress.png' | relative_url }}"
            alt="Baseline normal stress contour">
       <figcaption>
-        Figure 2. Normal stress distribution of the
+        Figure 4. Normal stress distribution of the
         baseline design.
       </figcaption>
     </figure>
@@ -965,7 +983,7 @@ technologies: [Fusion 360, ANSYS, MATLAB, Granta, Material Selection, Fracture M
       <img src="{{ '/assets/images/wrench-baseline-deflection.png' | relative_url }}"
            alt="Baseline deformation contour">
       <figcaption>
-        Figure 3. Total deformation of the baseline design.
+        Figure 5. Total deformation of the baseline design.
       </figcaption>
     </figure>
 
@@ -1742,7 +1760,7 @@ technologies: [Fusion 360, ANSYS, MATLAB, Granta, Material Selection, Fracture M
       <img src="{{ '/assets/images/wrench-cad.png' | relative_url }}"
            alt="Fusion 360 torque wrench model">
       <figcaption>
-        Figure 4. Redesigned torque wrench in Fusion 360.
+        Figure 6. Redesigned torque wrench in Fusion 360.
       </figcaption>
     </figure>
 
@@ -1750,7 +1768,7 @@ technologies: [Fusion 360, ANSYS, MATLAB, Granta, Material Selection, Fracture M
       <img src="{{ '/assets/images/wrench-cad-drawing.png' | relative_url }}"
            alt="Dimensioned engineering drawing">
       <figcaption>
-        Figure 5. Dimensioned engineering drawing
+        Figure 7. Dimensioned engineering drawing
         of the redesigned wrench.
       </figcaption>
     </figure>
@@ -1905,7 +1923,7 @@ technologies: [Fusion 360, ANSYS, MATLAB, Granta, Material Selection, Fracture M
          alt="Applied ANSYS loads and boundary conditions">
 
     <figcaption>
-      Figure 6. Applied force and displacement
+      Figure 8. Applied force and displacement
       constraints in ANSYS.
     </figcaption>
 
@@ -1921,7 +1939,7 @@ technologies: [Fusion 360, ANSYS, MATLAB, Granta, Material Selection, Fracture M
            alt="Redesigned wrench normal stress distribution">
 
       <figcaption>
-        Figure 7. Normal stress distribution of the
+        Figure 9. Normal stress distribution of the
         redesigned wrench.
       </figcaption>
 
@@ -1933,7 +1951,7 @@ technologies: [Fusion 360, ANSYS, MATLAB, Granta, Material Selection, Fracture M
            alt="Redesigned wrench total deformation">
 
       <figcaption>
-        Figure 8. Total deformation of the redesigned
+        Figure 10. Total deformation of the redesigned
         wrench at maximum torque.
       </figcaption>
 
@@ -2736,3 +2754,5 @@ fprintf('Governing allowable stress = %.2f ksi\n', ...
   </details>
 
 </section>
+
+</div>
