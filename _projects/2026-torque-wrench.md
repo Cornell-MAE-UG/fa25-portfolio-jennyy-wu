@@ -64,7 +64,7 @@ technologies: [Fusion 360, ANSYS, MATLAB, Granta, Material Selection, Fracture M
 
 .wrench-meta {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 20px;
   padding: 18px 0;
   margin: 24px 0 30px;
