@@ -1017,34 +1017,39 @@ figcaption {
 
   <!-- ===== PROJECT REPORT ===== -->
 
-  <section id="project-report">
+<section id="project-report">
 
-    <h2>Project Report</h2>
+  <h2>Project Report</h2>
 
-    <div class="sub-text">
-      <p>
-        The full project report provides additional details
-        on our design process, engineering analysis,
-        testing, and results.
-      </p>
-    </div>
+  <p class="sub-project-note">
+    MAE 3260 · System Dynamics · Fall 2026
+  </p>
 
-    <iframe
-      src="{{ '/assets/images/submersible_report.pdf' | relative_url }}"
-      title="Submersible Project Report"
-      style="width: 100%; height: 800px;
-            border: 1px solid #e6e6e6;
-            border-radius: 10px;">
-    </iframe>
-
-    <p style="margin-top: 20px;">
-      <a href="{{ '/assets/pdfs/submersible_report.pdf' | relative_url }}"
-        target="_blank" rel="noopener noreferrer">
-        View Full Project Report (PDF)
-      </a>
+  <div class="sub-text">
+    <p>
+      Full engineering analysis, mathematical modeling,
+      MATLAB simulations, and feedback control results.
     </p>
+  </div>
 
-  </section>
+  <a href="{{ '/assets/pdfs/submersible_report.pdf' | relative_url }}"
+     target="_blank"
+     rel="noopener noreferrer"
+     style="display: inline-block;
+            padding: 16px 30px;
+            margin: 15px auto;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            color: #333;
+            text-decoration: none;
+            font-size: 15px;
+            background: transparent;">
+
+    View Full Project Report (PDF) ↗
+
+  </a>
+
+</section>
 
   <!-- ===== TEAM ===== -->
 
