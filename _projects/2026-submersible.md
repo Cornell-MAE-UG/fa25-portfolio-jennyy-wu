@@ -1015,6 +1015,36 @@ figcaption {
 
 </section>
 
+  <!-- ===== PROJECT REPORT ===== -->
+
+  <section id="project-report">
+
+    <h2>Project Report</h2>
+
+    <div class="sub-text">
+      <p>
+        The full project report provides additional details
+        on our design process, engineering analysis,
+        testing, and results.
+      </p>
+    </div>
+
+    <iframe
+      src="{{ '/assets/images/submersible_report.pdf' | relative_url }}"
+      title="Submersible Project Report"
+      style="width: 100%; height: 800px;
+            border: 1px solid #e6e6e6;
+            border-radius: 10px;">
+    </iframe>
+
+    <p style="margin-top: 20px;">
+      <a href="{{ '/assets/pdfs/submersible_report.pdf' | relative_url }}"
+        target="_blank" rel="noopener noreferrer">
+        View Full Project Report (PDF)
+      </a>
+    </p>
+
+  </section>
 
   <!-- ===== TEAM ===== -->
 
