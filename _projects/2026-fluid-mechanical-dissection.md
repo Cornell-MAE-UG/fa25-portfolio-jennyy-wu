@@ -932,7 +932,7 @@ technologies: [Fluid Mechanics, Mechanical Dissection, Vacuum Systems, Mathemati
     <figure style="max-width: 850px;">
 
       <img
-        src="{{ '/assets/images/fluids_team.webp' | relative_url }}"
+        src="{{ '/assets/images/fluids_team.jpeg' | relative_url }}"
         alt="MAE 3230 Fluid Mechanics project team"
         loading="lazy"
       >
