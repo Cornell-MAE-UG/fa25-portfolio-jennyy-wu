@@ -404,6 +404,37 @@ technologies: [Fluid Mechanics, Mechanical Dissection, Vacuum Systems, Mathemati
 
   </section>
 
+    <!-- ===== GAS POCKET VOLUME SIMULATION ===== -->
+
+  <section>
+
+    <h2>Gas Pocket Volume Simulation</h2>
+
+    <p>
+      As the rotor turns, the gas pockets between
+      the three vanes expand and contract.
+      This simulation illustrates how chamber
+      volume changes with angular position,
+      driving gas intake and compression.
+    </p>
+
+    <div class="fluid-video">
+      <iframe
+        src="https://drive.google.com/file/d/1nQ_PUf5BjvnTSjhE1y7oE0c2MvPims_0/preview"
+        title="Gas Pocket Volume Simulation"
+        loading="lazy"
+        allow="autoplay; fullscreen"
+        allowfullscreen>
+      </iframe>
+    </div>
+
+    <p class="fluid-note">
+      Gas pocket volume simulation generated using
+      Claude as part of our team's geometry analysis.
+    </p>
+
+  </section>
+
 
   <!-- ===== MECHANICAL DISSECTION ===== -->
 
