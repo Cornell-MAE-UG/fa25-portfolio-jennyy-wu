@@ -573,36 +573,102 @@ figcaption {
 
     <!-- ===== BALLAST SYSTEM ===== -->
 
-  <section id="ballast">
+<section id="ballast">
 
-    <h2>Syringe-Based Ballast System</h2>
+  <h2>Syringe-Based Ballast System</h2>
 
-    <div class="sub-text">
-      <p>
-        The ballast system uses two motor-driven syringes
-        with rack-and-pinion mechanisms to control the
-        robot's buoyancy. Drawing in water increases the
-        robot's mass and helps it sink, while expelling
-        water helps it rise. A third syringe is dedicated
-        to collecting water samples.
-      </p>
+  <div class="sub-text">
+    <p>
+      The ballast system uses two motor-driven syringes
+      to control the submersible's buoyancy. Drawing in
+      water increases the robot's mass, allowing it to
+      sink, while expelling water allows it to rise.
+      A third syringe is dedicated to collecting
+      water samples for microplastics research.
+    </p>
+  </div>
 
-      <p>
-        During development, we considered motor torque,
-        gear alignment, syringe friction, ballast capacity,
-        and space constraints within the cylindrical enclosure.
-      </p>
+  <h3>Initial Rack-and-Pinion Design</h3>
+
+  <div class="sub-text">
+    <p>
+      The original ballast system used a rack-and-pinion
+      mechanism driven by a worm gear and N20 motor.
+      However, the design was unnecessarily complicated,
+      required multiple moving components, and was prone
+      to misalignment. The mechanism was also slow and
+      provided limited ballast capacity relative to the
+      size of the submersible.
+    </p>
+  </div>
+
+  <figure class="sub-full">
+    <img
+      src="{{ '/assets/images/sub_ballast.jpeg' | relative_url }}"
+      alt="Original rack-and-pinion ballast mechanism"
+      loading="lazy"
+      style="max-height: 340px; object-fit: contain;"
+    >
+    <figcaption>
+      Initial rack-and-pinion ballast system.
+    </figcaption>
+  </figure>
+
+  <h3>Lead Screw Redesign</h3>
+
+  <div class="sub-text">
+    <p>
+      To address these issues, we replaced the original
+      mechanism with a simpler lead screw system driven
+      by an N20 motor. Both syringe plungers are connected
+      through a single 3D-printed plate with a lead nut,
+      allowing them to move simultaneously.
+    </p>
+
+    <p>
+      The redesigned mechanism reduces mechanical
+      complexity, minimizes alignment issues, and
+      occupies less space within the enclosure.
+      The capacity of each syringe was also increased
+      from 100 mL to 150 mL to improve buoyancy control.
+    </p>
+  </div>
+
+  <div class="sub-specs">
+
+    <div class="sub-spec">
+      <div class="sub-spec-number">200 mL</div>
+      <div class="sub-spec-name">
+        Original Ballast Capacity
+      </div>
     </div>
+
+    <div class="sub-spec">
+      <div class="sub-spec-number">300 mL</div>
+      <div class="sub-spec-name">
+        Updated Ballast Capacity
+      </div>
+    </div>
+
+    <div class="sub-spec">
+      <div class="sub-spec-number">50%</div>
+      <div class="sub-spec-name">
+        Increase in Ballast Capacity
+      </div>
+    </div>
+
+  </div>
 
     <figure class="sub-full">
       <img
-        src="{{ '/assets/images/sub_ballast.jpeg' | relative_url }}"
-        alt="Physical ballast mechanism"
+        src="{{ '/assets/images/sub_ballast_new.jpeg' | relative_url }}"
+        alt="Redesigned lead screw ballast system"
         loading="lazy"
         style="max-height: 340px; object-fit: contain;"
       >
       <figcaption>
-        Physical prototype of the rack-and-pinion ballast system.
+        Redesigned lead screw mechanism with
+        synchronized syringe plungers.
       </figcaption>
     </figure>
 
@@ -611,8 +677,11 @@ figcaption {
     <div class="sub-text">
       <p>
         The video demonstrates how the motor-driven
-        rack-and-pinion mechanism converts rotational
-        motion into linear movement of the syringe plunger.
+        lead screw converts rotational motion into
+        linear movement, allowing both syringe plungers
+        to move simultaneously. This simplifies the
+        original mechanism and reduces the number of
+        moving components.
       </p>
     </div>
 
