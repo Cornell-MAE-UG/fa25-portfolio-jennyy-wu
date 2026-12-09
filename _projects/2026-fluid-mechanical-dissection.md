@@ -475,26 +475,6 @@ technologies: [Fluid Mechanics, Mechanical Dissection, Vacuum Systems, Mathemati
 
       </figure>
 
-      <figure>
-
-        <a
-          href="{{ '/assets/images/fmd_measurements.png' | relative_url }}"
-          target="_blank"
-          rel="noopener"
-        >
-          <img
-            src="{{ '/assets/images/fmd_measurements.png' | relative_url }}"
-            alt="Rotor measurements and theoretical pumping speed"
-            loading="lazy"
-          >
-        </a>
-
-        <figcaption>
-          Rotor measurements and pumping speed calculations.
-        </figcaption>
-
-      </figure>
-
     </div>
 
     <div class="fluid-video">
