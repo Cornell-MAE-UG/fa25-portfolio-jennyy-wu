@@ -1101,10 +1101,6 @@ technologies: [Fluid Mechanics, Mechanical Dissection, Vacuum Systems, Mathemati
       </span>
 
       <span class="fluid-skill">
-        Control Volume Analysis
-      </span>
-
-      <span class="fluid-skill">
         Engineering Analysis
       </span>
 
