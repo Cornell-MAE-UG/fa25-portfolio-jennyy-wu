@@ -451,10 +451,6 @@ technologies: [Fluid Mechanics, Mechanical Dissection, Vacuum Systems, Mathemati
 
   <section>
 
-    <span class="fluid-eyebrow">
-      Operating Principles
-    </span>
-
     <h2>How It Works</h2>
 
     <p>
@@ -524,10 +520,6 @@ technologies: [Fluid Mechanics, Mechanical Dissection, Vacuum Systems, Mathemati
 
   <section>
 
-    <span class="fluid-eyebrow">
-      Hands-On Investigation
-    </span>
-
     <h2>Mechanical Dissection</h2>
 
     <p>
@@ -588,10 +580,6 @@ technologies: [Fluid Mechanics, Mechanical Dissection, Vacuum Systems, Mathemati
   <!-- ===== TEAM ANALYSIS ===== -->
 
 <section class="fluid-team-analysis">
-
-  <span class="fluid-eyebrow">
-    Collaborative Engineering Analysis
-  </span>
 
   <h2>Pump Geometry &amp; Performance</h2>
 
