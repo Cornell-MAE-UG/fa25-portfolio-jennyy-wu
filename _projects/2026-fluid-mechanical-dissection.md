@@ -114,7 +114,7 @@ technologies: [Fluid Mechanics, Mechanical Dissection, Vacuum Systems, Mathemati
 }
 
 .fluid-hero {
-  max-width: 600px;
+  max-width: 800px;
 }
 
 .fluid-gallery {
@@ -381,7 +381,7 @@ technologies: [Fluid Mechanics, Mechanical Dissection, Vacuum Systems, Mathemati
       compress, and discharge air.
     </p>
 
-    <figure class="fluid-slide">
+    <figure class="fluid-slide" style="max-width: 550px;">
 
       <a
         href="{{ '/assets/images/fmd_geometry.png' | relative_url }}"
@@ -418,7 +418,7 @@ technologies: [Fluid Mechanics, Mechanical Dissection, Vacuum Systems, Mathemati
       driving gas intake and compression.
     </p>
 
-    <div class="fluid-video">
+    <div class="fluid-video" style="max-width: 600px;">
       <iframe
         src="https://drive.google.com/file/d/1nQ_PUf5BjvnTSjhE1y7oE0c2MvPims_0/preview"
         title="Gas Pocket Volume Simulation"
@@ -453,7 +453,7 @@ technologies: [Fluid Mechanics, Mechanical Dissection, Vacuum Systems, Mathemati
       to our fluid mechanics analysis.
     </p>
 
-    <div class="fluid-gallery">
+    <div class="fluid-gallery" style="grid-template-columns: 1fr; max-width: 850px; margin: 24px auto;">
 
       <figure>
 
