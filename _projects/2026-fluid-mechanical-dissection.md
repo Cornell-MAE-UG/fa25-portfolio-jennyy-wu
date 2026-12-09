@@ -721,12 +721,6 @@ technologies: [Fluid Mechanics, Mechanical Dissection, Vacuum Systems, Mathemati
 
   <h2>Pump Geometry &amp; Performance</h2>
 
-  <p>
-    Our team used measured pump geometry to model
-    gas pocket volumes, compression, and theoretical
-    pumping performance.
-  </p>
-
   <div class="fluid-results">
 
     <div class="fluid-result">
@@ -1042,15 +1036,10 @@ technologies: [Fluid Mechanics, Mechanical Dissection, Vacuum Systems, Mathemati
 
   <section>
 
-    <span class="fluid-eyebrow">
-      Final Team Presentation
-    </span>
-
     <h2>Fluid Mechanics Analysis</h2>
 
     <p>
-      Our final presentation combines each team
-      member's analysis to explain the fluid
+      Our final presentation analyzes the fluid
       mechanics behind the vacuum pump.
     </p>
 
@@ -1085,13 +1074,16 @@ technologies: [Fluid Mechanics, Mechanical Dissection, Vacuum Systems, Mathemati
     <h2>Key Takeaways</h2>
 
     <p>
-      This project strengthened my ability to
-      translate a physical mechanical system
-      into a mathematical model. I gained
-      experience defining moving control volumes,
-      making engineering assumptions, and
-      evaluating how individual component geometry
-      influences overall system performance.
+    This project strengthened my ability to translate a physical
+    mechanical system into a mathematical model. Through my
+    discharge valve analysis, I gained a better understanding
+    of how pressure differences, mechanical forces, and component
+    geometry work together to influence pump performance.
+    I also gained experience defining moving control volumes,
+    making engineering assumptions, and recognizing the
+    limitations of theoretical models. Working with my teammates
+    allowed me to connect my individual analysis to the operation
+    of the entire vacuum pump.
     </p>
 
     <div class="fluid-skills">
