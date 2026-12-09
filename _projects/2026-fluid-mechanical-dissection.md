@@ -298,7 +298,7 @@ technologies: [Fluid Mechanics, Mechanical Dissection, Vacuum Systems, Mathemati
 
     <figure class="fluid-hero">
       <img
-        src="{{ '/assets/images/vacuum_pump.JPG' | relative_url }}"
+        src="{{ '/assets/images/vacuum_pump_photo.png' | relative_url }}"
         alt="Rotary-vane vacuum pump"
       >
       <figcaption>
@@ -618,6 +618,23 @@ technologies: [Fluid Mechanics, Mechanical Dissection, Vacuum Systems, Mathemati
       <span class="fluid-skill">Engineering Design</span>
       <span class="fluid-skill">Technical Communication</span>
     </div>
+  </section>
+
+    <!-- ===== TEAM PHOTO ===== -->
+
+  <section>
+    <h2>Meet the Team</h2>
+
+    <figure style="max-width: 800px; margin: 24px auto;">
+      <img
+        src="{{ '/assets/images/fluids_team.jpeg' | relative_url }}"
+        alt="MAE 3230 Fluid-Mechanical Dissection Team"
+      >
+      <figcaption>
+        Our MAE 3230 Fluid-Mechanical Dissection team,
+        Fall 2026.
+      </figcaption>
+    </figure>
   </section>
 
 </div>
