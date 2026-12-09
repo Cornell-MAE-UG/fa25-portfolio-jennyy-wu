@@ -299,6 +299,90 @@ technologies: [Fluid Mechanics, Mechanical Dissection, Vacuum Systems, Mathemati
   }
 }
 
+/* ===== TEAM PERFORMANCE SECTION ===== */
+
+.fluid-team-analysis {
+  max-width: 950px;
+  margin: 0 auto 65px;
+}
+
+.fluid-team-analysis .fluid-results {
+  gap: 0;
+  padding: 24px 0;
+  margin: 30px auto;
+  border-top: 1px solid #d8d8d8;
+  border-bottom: 1px solid #d8d8d8;
+}
+
+.fluid-team-analysis .fluid-result {
+  background: transparent;
+  border-radius: 0;
+  padding: 8px 12px;
+  border-right: 1px solid #d8d8d8;
+}
+
+.fluid-team-analysis .fluid-result:last-child {
+  border-right: none;
+}
+
+.fluid-team-analysis .fluid-result-value {
+  font-size: clamp(26px, 3.5vw, 40px);
+  letter-spacing: -1.5px;
+  margin-bottom: 4px;
+}
+
+.fluid-unit {
+  display: block;
+  font-size: 13px;
+  color: #888;
+  margin-bottom: 12px;
+}
+
+.fluid-team-analysis .fluid-gallery {
+  gap: 24px;
+  align-items: stretch;
+}
+
+.fluid-team-analysis .fluid-gallery figure {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 16px;
+  text-align: left;
+}
+
+.fluid-team-analysis .fluid-gallery img {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: contain;
+  border: none;
+}
+
+.fluid-team-analysis figcaption {
+  border-top: 1px solid #eee;
+  padding: 14px 4px 4px;
+  color: #777;
+  font-size: 13px;
+}
+
+.fluid-team-analysis figcaption strong {
+  display: block;
+  color: #222;
+  font-size: 15px;
+  font-weight: 500;
+  margin-bottom: 5px;
+}
+
+@media (max-width: 700px) {
+  .fluid-team-analysis .fluid-result:nth-child(2) {
+    border-right: none;
+  }
+
+  .fluid-team-analysis .fluid-result {
+    padding: 18px 10px;
+  }
+}
+
 </style>
 
 
@@ -503,127 +587,107 @@ technologies: [Fluid Mechanics, Mechanical Dissection, Vacuum Systems, Mathemati
 
   <!-- ===== TEAM ANALYSIS ===== -->
 
-  <section>
+<section class="fluid-team-analysis">
 
-    <span class="fluid-eyebrow">
-      Collaborative Engineering Analysis
-    </span>
+  <span class="fluid-eyebrow">
+    Collaborative Engineering Analysis
+  </span>
 
-    <h2>Pump Geometry &amp; Performance</h2>
+  <h2>Pump Geometry &amp; Performance</h2>
 
-    <p>
-      Our team used the measured pump geometry
-      to model changing gas pocket volumes,
-      compression, and theoretical pumping speed.
-    </p>
+  <p>
+    Our team used measured pump geometry to model
+    gas pocket volumes, compression, and theoretical
+    pumping performance.
+  </p>
 
-    <div class="fluid-results">
+  <div class="fluid-results">
 
-      <div class="fluid-result">
-
-        <span class="fluid-result-value">
-          2.2 CFM
-        </span>
-
-        <span class="fluid-result-label">
-          Theoretical Pumping Speed
-        </span>
-
-      </div>
-
-      <div class="fluid-result">
-
-        <span class="fluid-result-value">
-          34.02 mm
-        </span>
-
-        <span class="fluid-result-label">
-          Rotor Radius
-        </span>
-
-      </div>
-
-      <div class="fluid-result">
-
-        <span class="fluid-result-value">
-          39.28 mm
-        </span>
-
-        <span class="fluid-result-label">
-          Cam Ring Radius
-        </span>
-
-      </div>
-
-      <div class="fluid-result">
-
-        <span class="fluid-result-value">
-          5.26 mm
-        </span>
-
-        <span class="fluid-result-label">
-          Rotor Eccentricity
-        </span>
-
-      </div>
-
+    <div class="fluid-result">
+      <span class="fluid-result-value">2.2</span>
+      <span class="fluid-unit">CFM</span>
+      <span class="fluid-result-label">
+        Theoretical Pumping Speed
+      </span>
     </div>
 
-    <div class="fluid-gallery">
-
-      <figure>
-
-        <a
-          href="{{ '/assets/images/fmd_compression.png' | relative_url }}"
-          target="_blank"
-          rel="noopener"
-        >
-          <img
-            src="{{ '/assets/images/fmd_compression.png' | relative_url }}"
-            alt="Compression model incorporating pump dimensions"
-            loading="lazy"
-          >
-        </a>
-
-        <figcaption>
-          Team compression model incorporating
-          measured dimensions.
-        </figcaption>
-
-      </figure>
-
-      <figure>
-
-        <a
-          href="{{ '/assets/images/fmd_performance.png' | relative_url }}"
-          target="_blank"
-          rel="noopener"
-        >
-          <img
-            src="{{ '/assets/images/fmd_performance.png' | relative_url }}"
-            alt="Theoretical vacuum pump pressure decay graph"
-            loading="lazy"
-          >
-        </a>
-
-        <figcaption>
-          Theoretical pressure decay and pump performance.
-        </figcaption>
-
-      </figure>
-
+    <div class="fluid-result">
+      <span class="fluid-result-value">34.02</span>
+      <span class="fluid-unit">mm</span>
+      <span class="fluid-result-label">
+        Rotor Radius
+      </span>
     </div>
 
-    <p class="fluid-note">
-      Collaborative team results. Pumping speed
-      and pressure decay were theoretically modeled,
-      not experimentally validated.
-    </p>
+    <div class="fluid-result">
+      <span class="fluid-result-value">39.28</span>
+      <span class="fluid-unit">mm</span>
+      <span class="fluid-result-label">
+        Cam Ring Radius
+      </span>
+    </div>
 
-  </section>
+    <div class="fluid-result">
+      <span class="fluid-result-value">5.26</span>
+      <span class="fluid-unit">mm</span>
+      <span class="fluid-result-label">
+        Rotor Eccentricity
+      </span>
+    </div>
 
+  </div>
 
-  <div class="fluid-divider"></div>
+  <div class="fluid-gallery">
+
+    <figure>
+      <a
+        href="{{ '/assets/images/fmd_compression.png' | relative_url }}"
+        target="_blank"
+        rel="noopener"
+      >
+        <img
+          src="{{ '/assets/images/fmd_compression.png' | relative_url }}"
+          alt="Rotary-vane pump compression model"
+          loading="lazy"
+        >
+      </a>
+
+      <figcaption>
+        <strong>01 / Compression Model</strong>
+        Gas pocket geometry and volume changes
+        throughout rotor rotation.
+      </figcaption>
+    </figure>
+
+    <figure>
+      <a
+        href="{{ '/assets/images/fmd_performance.png' | relative_url }}"
+        target="_blank"
+        rel="noopener"
+      >
+        <img
+          src="{{ '/assets/images/fmd_performance.png' | relative_url }}"
+          alt="Theoretical vacuum pump performance"
+          loading="lazy"
+        >
+      </a>
+
+      <figcaption>
+        <strong>02 / Pump Performance</strong>
+        Theoretical pressure decay as gas is
+        removed from the system.
+      </figcaption>
+    </figure>
+
+  </div>
+
+  <p class="fluid-note">
+    Collaborative team results. Pumping speed and
+    pressure decay were theoretically modeled,
+    not experimentally validated.
+  </p>
+
+</section>
 
 
   <!-- ===== INDIVIDUAL CONTRIBUTIONS ===== -->
