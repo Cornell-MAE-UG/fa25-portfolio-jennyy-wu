@@ -383,6 +383,148 @@ technologies: [Fluid Mechanics, Mechanical Dissection, Vacuum Systems, Mathemati
   }
 }
 
+/* ===== INDIVIDUAL DISCHARGE ANALYSIS ===== */
+
+.fluid-individual {
+  max-width: 950px;
+  margin: 0 auto 65px;
+}
+
+.fluid-individual .fluid-intro {
+  max-width: 750px;
+  margin-bottom: 35px;
+}
+
+.fluid-analysis-row {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 30px;
+  align-items: center;
+  padding: 30px 0;
+  border-top: 1px solid #d8d8d8;
+}
+
+.fluid-analysis-row figure {
+  margin: 0;
+}
+
+.fluid-analysis-row img {
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  background: #fff;
+}
+
+.fluid-analysis-content {
+  text-align: left;
+}
+
+.fluid-step {
+  display: block;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #888;
+  margin-bottom: 10px;
+}
+
+.fluid-analysis-content h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 26px;
+  font-weight: 400;
+  line-height: 1.2;
+  margin: 0 0 15px;
+}
+
+.fluid-analysis-content p {
+  font-size: 14px;
+  line-height: 1.75;
+  margin: 0 0 15px;
+}
+
+.fluid-analysis-content .fluid-equation {
+  background: transparent;
+  border-left: 2px solid #999;
+  border-radius: 0;
+  padding: 10px 15px;
+  margin: 18px 0;
+  text-align: left;
+}
+
+.fluid-analysis-content .fluid-equation-math {
+  font-size: clamp(16px, 1.8vw, 22px);
+}
+
+.fluid-analysis-content .fluid-equation-label {
+  font-size: 10px;
+  margin-bottom: 6px;
+}
+
+.fluid-findings {
+  border-top: 1px solid #d8d8d8;
+  padding-top: 30px;
+  margin-top: 10px;
+}
+
+.fluid-findings-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  max-width: 750px;
+  margin: 25px auto;
+  padding: 25px 0;
+  border-top: 1px solid #d8d8d8;
+  border-bottom: 1px solid #d8d8d8;
+}
+
+.fluid-finding {
+  padding: 10px 25px;
+}
+
+.fluid-finding:first-child {
+  border-right: 1px solid #d8d8d8;
+}
+
+.fluid-finding-number {
+  display: block;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 55px;
+  letter-spacing: -2px;
+  color: #222;
+  margin-bottom: 10px;
+}
+
+.fluid-finding-title {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.fluid-finding-description {
+  font-size: 13px;
+  line-height: 1.6;
+  color: #777;
+}
+
+@media (max-width: 700px) {
+  .fluid-analysis-row {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .fluid-analysis-content {
+    text-align: left;
+  }
+
+  .fluid-finding {
+    padding: 10px;
+  }
+
+  .fluid-finding-number {
+    font-size: 38px;
+  }
+}
+
 </style>
 
 
@@ -678,38 +820,31 @@ technologies: [Fluid Mechanics, Mechanical Dissection, Vacuum Systems, Mathemati
 </section>
 
 
-  <!-- ===== INDIVIDUAL CONTRIBUTIONS ===== -->
+  
+<!-- ===== INDIVIDUAL CONTRIBUTIONS ===== -->
 
-  <section>
+<section class="fluid-individual">
 
-    <span class="fluid-eyebrow">
-      Individual Contribution
-    </span>
+  <span class="fluid-eyebrow">
+    Individual Contribution
+  </span>
 
-    <h2>My Discharge Valve Analysis</h2>
+  <h2>My Discharge Valve Analysis</h2>
 
-    <p>
-      While my teammates analyzed the pump geometry,
-      intake, compression, and overall performance,
-      I focused on the discharge stage. I developed
-      a mathematical model to determine when the
-      exhaust valve opens and how compressed gas
-      exits the chamber.
-    </p>
-
-    <p>
-      I created the following diagrams and derivations
-      using force balances, Reynolds Transport Theorem,
-      Bernoulli's equation, and conservation of mass.
-    </p>
+  <p class="fluid-intro">
+    While my teammates analyzed pump geometry, intake,
+    compression, and overall performance, I focused on
+    the discharge stage. I developed a mathematical
+    model to determine when the exhaust valve opens
+    and how compressed gas exits the chamber.
+  </p>
 
 
-    <!-- VALVE OPENING -->
+  <!-- ===== VALVE OPENING ===== -->
 
-    <h3>01 — Valve Opening Condition</h3>
+  <div class="fluid-analysis-row">
 
-    <figure class="fluid-slide">
-
+    <figure>
       <a
         href="{{ '/assets/images/fmd_discharge.png' | relative_url }}"
         target="_blank"
@@ -717,45 +852,60 @@ technologies: [Fluid Mechanics, Mechanical Dissection, Vacuum Systems, Mathemati
       >
         <img
           src="{{ '/assets/images/fmd_discharge.png' | relative_url }}"
-          alt="My handwritten exhaust valve diagrams and force balance"
+          alt="My closed and open exhaust valve diagrams"
           loading="lazy"
         >
       </a>
 
       <figcaption>
-        My force balance and valve opening derivation.
-        Click to enlarge.
+        My exhaust valve force diagrams.
       </figcaption>
-
     </figure>
 
-    <div class="fluid-equation">
+    <div class="fluid-analysis-content">
 
-      <span class="fluid-equation-label">
-        Valve Opening Criterion
+      <span class="fluid-step">
+        01 / Force Balance
       </span>
 
-      <span class="fluid-equation-math">
-        P<sub>c</sub> &gt; P<sub>d</sub>
-        + F<sub>0</sub> / A<sub>eff</sub>
-      </span>
+      <h3>When Does the Valve Open?</h3>
+
+      <p>
+        I developed a force balance to determine
+        the chamber pressure required to overcome
+        the valve's initial closing resistance.
+      </p>
+
+      <div class="fluid-equation">
+
+        <span class="fluid-equation-label">
+          Valve Opening Criterion
+        </span>
+
+        <span class="fluid-equation-math">
+          P<sub>c</sub> &gt; P<sub>d</sub>
+          + F<sub>0</sub>/A<sub>eff</sub>
+        </span>
+
+      </div>
+
+      <p>
+        Once the gas pocket reaches the exhaust port,
+        the valve opens when the pressure force
+        exceeds its closing resistance, allowing
+        compressed gas to escape.
+      </p>
 
     </div>
 
-    <p>
-      The valve begins to open when the pressure
-      force exceeds its initial closing resistance,
-      provided the gas pocket is connected to
-      the exhaust port.
-    </p>
+  </div>
 
 
-    <!-- DISCHARGE FLOW -->
+  <!-- ===== DISCHARGE FLOW ===== -->
 
-    <h3>02 — Conservation of Mass &amp; Discharge Flow</h3>
+  <div class="fluid-analysis-row">
 
-    <figure class="fluid-slide">
-
+    <figure>
       <a
         href="{{ '/assets/images/fmd_mass_flow.png' | relative_url }}"
         target="_blank"
@@ -763,96 +913,120 @@ technologies: [Fluid Mechanics, Mechanical Dissection, Vacuum Systems, Mathemati
       >
         <img
           src="{{ '/assets/images/fmd_mass_flow.png' | relative_url }}"
-          alt="My moving control volume and discharge mass flow derivation"
+          alt="My moving control volume diagram"
           loading="lazy"
         >
       </a>
 
       <figcaption>
-        My moving control volume, Bernoulli analysis,
-        and discharge flow model.
-        Click to enlarge.
+        My moving control volume during discharge.
       </figcaption>
-
     </figure>
 
-    <div class="fluid-equation">
+    <div class="fluid-analysis-content">
 
-      <span class="fluid-equation-label">
-        Moving Control Volume
+      <span class="fluid-step">
+        02 / Fluid Mechanics
       </span>
 
-      <span class="fluid-equation-math">
-        V(d&rho;<sub>c</sub>/dt)
-        + &rho;<sub>c</sub>(dV/dt)
-        = &minus;ṁ<sub>out</sub>
-      </span>
+      <h3>Modeling Discharge Flow</h3>
+
+      <p>
+        I applied Reynolds Transport Theorem to
+        account for the changing volume and density
+        of the gas pocket during discharge.
+      </p>
+
+      <div class="fluid-equation">
+
+        <span class="fluid-equation-label">
+          Conservation of Mass
+        </span>
+
+        <span class="fluid-equation-math">
+          V(d&rho;<sub>c</sub>/dt)
+          + &rho;<sub>c</sub>(dV/dt)
+          = &minus;ṁ<sub>out</sub>
+        </span>
+
+      </div>
+
+      <p>
+        Using Bernoulli's equation and continuity,
+        I approximated the discharge mass flow rate.
+      </p>
+
+      <div class="fluid-equation">
+
+        <span class="fluid-equation-label">
+          Discharge Mass Flow Rate
+        </span>
+
+        <span class="fluid-equation-math">
+          ṁ<sub>out</sub> &asymp;
+          C<sub>d</sub>A<sub>o</sub>
+          &radic;[2&rho;(P<sub>c</sub> &minus; P<sub>d</sub>)]
+        </span>
+
+      </div>
 
     </div>
 
-    <div class="fluid-equation">
+  </div>
 
-      <span class="fluid-equation-label">
-        Approximate Discharge Mass Flow Rate
-      </span>
 
-      <span class="fluid-equation-math">
-        ṁ<sub>out</sub> &asymp;
-        C<sub>d</sub>A<sub>o</sub>
-        &radic;[2&rho;(P<sub>c</sub> &minus; P<sub>d</sub>)]
-      </span>
+  <!-- ===== ENGINEERING FINDINGS ===== -->
 
-    </div>
+  <div class="fluid-findings">
+
+    <span class="fluid-eyebrow">
+      03 / Engineering Findings
+    </span>
+
+    <h2>Geometry Matters</h2>
 
     <p>
-      Using a moving control volume, I accounted
-      for the changing density and volume of the
-      gas pocket and approximated the mass flow
-      rate through the exhaust valve.
+      My model predicts that discharge mass flow
+      is more sensitive to changes in valve opening
+      area than to proportional changes in pressure
+      difference.
     </p>
 
+    <div class="fluid-findings-grid">
 
-    <!-- INDIVIDUAL FINDINGS -->
+      <div class="fluid-finding">
 
-    <h3>03 — Engineering Findings</h3>
-
-    <div class="fluid-results two-column">
-
-      <div class="fluid-result">
-
-        <span class="fluid-result-value">
+        <span class="fluid-finding-number">
           2&times;
         </span>
 
-        <span class="fluid-result-label">
-          Predicted mass flow rate when
-          valve opening area is doubled.
+        <span class="fluid-finding-title">
+          Double the Opening Area
+        </span>
+
+        <span class="fluid-finding-description">
+          Predicted doubling of discharge mass flow.
         </span>
 
       </div>
 
-      <div class="fluid-result">
+      <div class="fluid-finding">
 
-        <span class="fluid-result-value">
+        <span class="fluid-finding-number">
           +41%
         </span>
 
-        <span class="fluid-result-label">
-          Predicted mass flow increase when
-          pressure difference is doubled.
+        <span class="fluid-finding-title">
+          Double the Pressure Difference
+        </span>
+
+        <span class="fluid-finding-description">
+          Predicted increase in discharge mass flow.
         </span>
 
       </div>
 
     </div>
-
-    <p>
-      My analysis demonstrated how valve geometry
-      and pressure differences influence discharge
-      performance, with mass flow being directly
-      proportional to opening area and proportional
-      to the square root of the pressure difference.
-    </p>
 
     <p class="fluid-note">
       Theoretical predictions assuming quasi-steady
@@ -862,10 +1036,10 @@ technologies: [Fluid Mechanics, Mechanical Dissection, Vacuum Systems, Mathemati
       flow model.
     </p>
 
-  </section>
+  </div>
 
+</section>
 
-  <div class="fluid-divider"></div>
 
 
   <!-- ===== FINAL FMD VIDEO ===== -->
