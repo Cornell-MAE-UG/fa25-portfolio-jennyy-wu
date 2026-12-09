@@ -534,10 +534,6 @@ technologies: [Fluid Mechanics, Mechanical Dissection, Vacuum Systems, Mathemati
 
   <section>
 
-    <span class="fluid-eyebrow">
-      Cornell University · Fall 2026
-    </span>
-
     <h1>Fluid-Mechanical Dissection</h1>
 
     <div class="fluid-meta">
