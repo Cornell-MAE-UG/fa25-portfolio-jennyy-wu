@@ -3,7 +3,7 @@ layout: project
 title: Fluid-Mechanical Dissection
 permalink: /projects/fluid-mechanical-dissection/
 description: MAE 3230 Fluid Mechanics — Rotary-Vane Vacuum Pump
-technologies: [Fluid Mechanics, Mechanical Dissection, Vacuum Systems, Engineering Analysis]
+technologies: [Fluid Mechanics, Mechanical Dissection, Vacuum Systems, Mathematical Modeling, Engineering Analysis]
 ---
 
 <style>
@@ -119,19 +119,31 @@ technologies: [Fluid Mechanics, Mechanical Dissection, Vacuum Systems, Engineeri
   color: #888;
 }
 
-/* ===== IMAGE PLACEHOLDERS ===== */
+/* ===== VIDEOS ===== */
 
-.fluid-placeholder {
-  min-height: 240px;
-  padding: 25px;
+.fluid-video {
+  position: relative;
+  width: 100%;
+  max-width: 800px;
+  aspect-ratio: 16 / 9;
+  margin: 24px auto 12px;
   background: #f5f5f3;
-  border: 1px dashed #d8d8d5;
   border-radius: 5px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  color: #999;
+  overflow: hidden;
+}
+
+.fluid-video iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.fluid-video-link {
   font-size: 13px;
+  color: #777;
+  text-decoration: underline;
 }
 
 /* ===== PROCESS ===== */
@@ -168,6 +180,61 @@ technologies: [Fluid Mechanics, Mechanical Dissection, Vacuum Systems, Engineeri
   line-height: 1.7;
 }
 
+/* ===== ENGINEERING FINDINGS ===== */
+
+.fluid-results {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  max-width: 800px;
+  margin: 28px auto 12px;
+}
+
+.fluid-result {
+  padding: 25px 15px;
+  background: #f5f5f3;
+  border-radius: 5px;
+}
+
+.fluid-result-value {
+  display: block;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 38px;
+  color: #222;
+  margin-bottom: 8px;
+}
+
+.fluid-result-label {
+  display: block;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #555;
+}
+
+.fluid-note {
+  font-size: 12px !important;
+  color: #888 !important;
+}
+
+/* ===== SKILLS ===== */
+
+.fluid-skills {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  max-width: 800px;
+  margin: 24px auto;
+}
+
+.fluid-skill {
+  padding: 8px 15px;
+  border: 1px solid #dededb;
+  border-radius: 4px;
+  font-size: 13px;
+  color: #555;
+}
+
 /* ===== MOBILE ===== */
 
 @media (max-width: 700px) {
@@ -183,7 +250,8 @@ technologies: [Fluid Mechanics, Mechanical Dissection, Vacuum Systems, Engineeri
     font-size: 12px;
   }
 
-  .fluid-gallery {
+  .fluid-gallery,
+  .fluid-results {
     grid-template-columns: 1fr;
   }
 }
@@ -214,8 +282,18 @@ technologies: [Fluid Mechanics, Mechanical Dissection, Vacuum Systems, Engineeri
     </div>
 
     <p>
-      For our MAE 3230 Fluid Mechanics project, my group is disassembling a rotary-vane vacuum pump to understand how its internal components work
-      together to create suction.
+      As part of MAE 3230: Fluid Mechanics at Cornell
+      University, my team dissected and analyzed a
+      rotary-vane vacuum pump to understand how its
+      internal components work together to create
+      and maintain a vacuum.
+    </p>
+
+    <p>
+      Our goal was to connect the mechanical design
+      of the pump to fundamental fluid mechanics
+      principles by examining how gas enters,
+      compresses, and exits the system.
     </p>
 
     <figure class="fluid-hero">
@@ -256,16 +334,204 @@ technologies: [Fluid Mechanics, Mechanical Dissection, Vacuum Systems, Engineeri
     </p>
   </section>
 
-  <!-- ===== DISSECTION ===== -->
+  <!-- ===== INDIVIDUAL CONTRIBUTIONS ===== -->
+
+  <section>
+    <h2>My Contributions</h2>
+
+    <p>
+      While my teammates focused on other stages
+      and components of the vacuum pump, I was
+      responsible for analyzing the discharge stage.
+      Specifically, I investigated when the exhaust
+      valve opens and how compressed gas exits
+      the chamber.
+    </p>
+
+    <p>
+      I developed a force balance to determine the
+      pressure required to open the exhaust valve
+      and applied Reynolds Transport Theorem,
+      Bernoulli's equation, and conservation of mass
+      to develop a mathematical model of the
+      discharge flow rate.
+    </p>
+
+    <p>
+      I also developed diagrams and presented my
+      analysis in our team's fluid mechanics video,
+      explaining how valve geometry and pressure
+      differences influence discharge performance.
+    </p>
+  </section>
+
+  <!-- ===== FLUID MECHANICS VIDEO ===== -->
+
+  <section>
+    <h2>Fluid Mechanics Analysis</h2>
+
+    <p>
+      Our team applied fluid mechanics principles
+      to analyze the different stages of the
+      vacuum pump's operation. The following
+      presentation combines our individual analyses
+      to explain how the pump generates and
+      maintains a vacuum.
+    </p>
+
+    <div class="fluid-video">
+      <iframe
+        src="https://www.youtube.com/embed/VFLgb_qj3Gg"
+        title="Fluid Mechanics Analysis of a Rotary-Vane Vacuum Pump"
+        loading="lazy"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen>
+      </iframe>
+    </div>
+
+    <a
+      class="fluid-video-link"
+      href="https://www.youtube.com/watch?v=VFLgb_qj3Gg"
+      target="_blank"
+      rel="noopener noreferrer">
+      Watch on YouTube
+    </a>
+  </section>
+
+  <!-- ===== ENGINEERING ANALYSIS ===== -->
+
+  <section>
+    <h2>Discharge Valve Analysis</h2>
+
+    <p>
+      My analysis focused on the relationship between
+      chamber pressure, downstream pressure, valve
+      opening area, and discharge mass flow rate.
+    </p>
+
+    <div class="fluid-process">
+
+      <div class="fluid-process-item">
+        <span class="fluid-process-number">01</span>
+        <div>
+          <strong>Determine the Valve Opening Condition</strong>
+          <p>
+            Applied a force balance to determine when
+            the pressure force acting on the exhaust
+            valve exceeds its closing resistance,
+            allowing compressed gas to exit.
+          </p>
+        </div>
+      </div>
+
+      <div class="fluid-process-item">
+        <span class="fluid-process-number">02</span>
+        <div>
+          <strong>Define a Moving Control Volume</strong>
+          <p>
+            Applied Reynolds Transport Theorem to
+            account for the changing volume and density
+            of the gas trapped between the rotating
+            vanes during discharge.
+          </p>
+        </div>
+      </div>
+
+      <div class="fluid-process-item">
+        <span class="fluid-process-number">03</span>
+        <div>
+          <strong>Model the Discharge Flow Rate</strong>
+          <p>
+            Combined Bernoulli's equation and
+            conservation of mass to approximate the
+            discharge mass flow rate, assuming
+            quasi-steady flow and small density
+            changes across the valve.
+          </p>
+        </div>
+      </div>
+
+      <div class="fluid-process-item">
+        <span class="fluid-process-number">04</span>
+        <div>
+          <strong>Evaluate Design Parameters</strong>
+          <p>
+            Examined how the valve opening area and
+            pressure difference influence discharge
+            flow, highlighting the importance of
+            valve geometry in pump design.
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="fluid-results">
+
+      <div class="fluid-result">
+        <span class="fluid-result-value">2&times;</span>
+        <span class="fluid-result-label">
+          Predicted mass flow rate when the valve
+          opening area is doubled.
+        </span>
+      </div>
+
+      <div class="fluid-result">
+        <span class="fluid-result-value">+41%</span>
+        <span class="fluid-result-label">
+          Predicted increase in mass flow rate when
+          the pressure difference is doubled.
+        </span>
+      </div>
+
+    </div>
+
+    <p class="fluid-note">
+      Theoretical predictions based on the simplified
+      discharge model, holding all other parameters
+      constant. These results were not experimentally
+      measured.
+    </p>
+
+    <p>
+      These results demonstrate that the discharge
+      mass flow rate is directly proportional to
+      the valve opening area but proportional to
+      the square root of the pressure difference.
+      This highlights how valve geometry can
+      influence overall pump performance.
+    </p>
+  </section>
+
+  <!-- ===== MECHANICAL DISSECTION ===== -->
 
   <section>
     <h2>Mechanical Dissection</h2>
 
     <p>
-      Our goal is to examine the pump's internal
-      construction and connect what we observe
-      to the fluid mechanics behind its operation.
+      As a team, we disassembled the vacuum pump
+      to examine its internal construction and
+      identify how its mechanical components
+      contribute to its fluid-mechanical operation.
     </p>
+
+    <div class="fluid-video">
+      <iframe
+        src="https://drive.google.com/file/d/1BoTR0ygx7-umnwYDB0TK_7d3A4EU5U-g/preview"
+        title="Rotary-Vane Vacuum Pump Mechanical Dissection"
+        loading="lazy"
+        allow="autoplay; fullscreen"
+        allowfullscreen>
+      </iframe>
+    </div>
+
+    <a
+      class="fluid-video-link"
+      href="https://drive.google.com/file/d/1BoTR0ygx7-umnwYDB0TK_7d3A4EU5U-g/view?usp=sharing"
+      target="_blank"
+      rel="noopener noreferrer">
+      Watch on Google Drive
+    </a>
 
     <div class="fluid-process">
 
@@ -274,8 +540,8 @@ technologies: [Fluid Mechanics, Mechanical Dissection, Vacuum Systems, Engineeri
         <div>
           <strong>Disassemble the Housing</strong>
           <p>
-            Open the pump and document how its
-            components are arranged.
+            Opened the pump and examined how its
+            internal components were arranged.
           </p>
         </div>
       </div>
@@ -285,8 +551,8 @@ technologies: [Fluid Mechanics, Mechanical Dissection, Vacuum Systems, Engineeri
         <div>
           <strong>Identify the Internal Mechanisms</strong>
           <p>
-            Examine the rotor, vanes, chamber,
-            inlet, and outlet.
+            Examined the rotor, sliding vanes,
+            chamber, inlet, and outlet.
           </p>
         </div>
       </div>
@@ -296,7 +562,7 @@ technologies: [Fluid Mechanics, Mechanical Dissection, Vacuum Systems, Engineeri
         <div>
           <strong>Analyze the Fluid Motion</strong>
           <p>
-            Investigate how changing chamber
+            Investigated how changing chamber
             volume produces airflow and
             pressure differences.
           </p>
@@ -308,67 +574,50 @@ technologies: [Fluid Mechanics, Mechanical Dissection, Vacuum Systems, Engineeri
         <div>
           <strong>Connect Theory to Design</strong>
           <p>
-            Consider how clearances, sealing,
-            and component geometry influence
-            pump performance.
+            Connected the mechanical components
+            and pump geometry to the fluid
+            mechanics behind vacuum generation.
           </p>
         </div>
       </div>
 
     </div>
+  </section>
 
-    <div class="fluid-gallery">
-      <figure>
-        <div class="fluid-placeholder">
-          Add disassembly photograph
-        </div>
-        <figcaption>
-          Figure 2. Pump housing and internal assembly.
-        </figcaption>
-      </figure>
+  <!-- ===== KEY TAKEAWAYS ===== -->
 
-      <figure>
-        <div class="fluid-placeholder">
-          Add internal mechanism photograph
-        </div>
-        <figcaption>
-          Figure 3. Rotor and vane mechanism.
-        </figcaption>
-      </figure>
+  <section>
+    <h2>Key Takeaways</h2>
+
+    <p>
+      This project strengthened my ability to apply
+      theoretical fluid mechanics concepts to a
+      real mechanical system. I gained experience
+      defining moving control volumes, developing
+      mathematical models, and making engineering
+      assumptions to simplify complex fluid behavior.
+    </p>
+
+    <p>
+      Through my discharge valve analysis, I gained
+      a better understanding of how individual
+      component design decisions can influence
+      the performance of an entire system.
+      Working with my teammates also helped me
+      develop my ability to communicate technical
+      concepts and combine individual analyses
+      into a larger engineering investigation.
+    </p>
+
+    <div class="fluid-skills">
+      <span class="fluid-skill">Fluid Mechanics</span>
+      <span class="fluid-skill">Mathematical Modeling</span>
+      <span class="fluid-skill">Control Volume Analysis</span>
+      <span class="fluid-skill">Mechanical Dissection</span>
+      <span class="fluid-skill">Force and Pressure Analysis</span>
+      <span class="fluid-skill">Engineering Design</span>
+      <span class="fluid-skill">Technical Communication</span>
     </div>
-  </section>
-
-  <!-- ===== ENGINEERING ANALYSIS ===== -->
-
-  <section>
-    <h2>Engineering Analysis</h2>
-
-    <p>
-      One of the main questions we're exploring
-      is how the pump converts rotational motion
-      into a pressure difference.
-    </p>
-
-    <p>
-      We're looking at how the geometry of the
-      rotor and chamber affects the volume
-      of trapped air, and how sealing and
-      mechanical clearances influence the
-      pump's ability to maintain a vacuum.
-    </p>
-  </section>
-
-  <!-- ===== PROJECT STATUS ===== -->
-
-  <section>
-    <h2>Next Steps</h2>
-
-    <p>
-      As we continue the dissection, we'll document
-      the internal components, examine the pump's
-      operating mechanism, and connect our
-      observations to concepts from MAE 3230.
-    </p>
   </section>
 
 </div>
