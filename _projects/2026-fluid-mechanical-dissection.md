@@ -350,7 +350,7 @@ technologies: [Fluid Mechanics, Mechanical Dissection, Vacuum Systems, Mathemati
     <figure class="fluid-hero">
 
       <img
-        src="{{ '/assets/images/vacuum_pump.JPG' | relative_url }}"
+        src="{{ '/assets/images/vacuum_pump_photo.png' | relative_url }}"
         alt="Rotary-vane vacuum pump"
       >
 
